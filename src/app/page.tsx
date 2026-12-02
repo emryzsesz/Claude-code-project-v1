@@ -217,16 +217,7 @@ export default function Home() {
           </h2>
           <p className="mt-4 text-base leading-7 text-white/70">
             A few words from clients we have worked with across web design,
-            POS setup, and book promotion. Read every review on{" "}
-            <a
-              href="https://www.fiverr.com/emryz_tech"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-lime underline underline-offset-4 hover:text-green"
-            >
-              our Fiverr profile
-            </a>
-            .
+            POS setup, and book promotion.
           </p>
         </Reveal>
         <div className="mt-14">
