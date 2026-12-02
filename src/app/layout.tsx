@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { Poppins, Open_Sans } from "next/font/google";
+import "@fontsource/poppins/500.css";
+import "@fontsource/poppins/600.css";
+import "@fontsource/poppins/700.css";
+import "@fontsource/open-sans/400.css";
+import "@fontsource/open-sans/500.css";
+import "@fontsource/open-sans/600.css";
+import "@fontsource/open-sans/700.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollProgressBar from "@/components/motion/ScrollProgressBar";
@@ -11,17 +17,7 @@ import CustomCursor from "@/components/motion/CustomCursor";
 import SoundToggle from "@/components/SoundToggle";
 import "./globals.css";
 
-const poppins = Poppins({
-  variable: "--font-poppins",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-});
 
-const openSans = Open_Sans({
-  variable: "--font-open-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
 
 // Resolves against whichever domain this deployment actually runs on:
 // the production domain once one is attached, the preview URL Vercel
@@ -65,7 +61,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${poppins.variable} ${openSans.variable} h-full antialiased`}
+      className="h-full antialiased"
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <MotionProvider>

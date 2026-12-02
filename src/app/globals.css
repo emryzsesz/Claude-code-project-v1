@@ -27,8 +27,8 @@
   --color-lime: var(--lime);
   --color-mist: var(--mist);
   --color-border-soft: var(--border-soft);
-  --font-heading: var(--font-poppins);
-  --font-body: var(--font-open-sans);
+  --font-heading: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Open Sans", ui-sans-serif, system-ui, sans-serif;
 }
 
 body {
