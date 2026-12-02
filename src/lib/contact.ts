@@ -9,7 +9,7 @@ export const WHATSAPP_AUDIT_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encod
   AUDIT_MESSAGE
 )}`;
 
-export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
+export const WHATSAPP_URL = "https://wa.me/emryzdigital";
 
 const VIDEO_MESSAGE =
   "Hi Emmanuel, I found you through your website. I'd like a free video idea for my business or book.";

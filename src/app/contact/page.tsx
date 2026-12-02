@@ -53,7 +53,7 @@ export default function ContactPage() {
                 <div>
                   <p className="font-semibold text-white">WhatsApp (fastest)</p>
                   <a
-                    href="https://wa.me/2348165993286"
+                    href="https://wa.me/emryzdigital"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-lime hover:text-green"
