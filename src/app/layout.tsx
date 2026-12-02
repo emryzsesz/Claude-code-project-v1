@@ -33,9 +33,9 @@ const SITE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
     ? `https://${process.env.VERCEL_URL}`
     : "http://localhost:3000";
 
-const SITE_TITLE = "Emryz Digital: Websites, POS Solutions, and Author Growth";
+const SITE_TITLE = "Emryz Digital: Websites, POS Setup, AI Video Ads and Book Trailers";
 const SITE_DESCRIPTION =
-  "Emryz Digital builds and rebuilds websites on Wix and Squarespace, sets up POS solutions on Toast and Square, and helps authors grow their readership.";
+  "Emryz Digital builds websites on Wix and Squarespace, sets up Toast, Square and Clover POS for restaurants and retail, and makes AI video ads and book trailers.";
 
 export const metadata: Metadata = {
   title: {

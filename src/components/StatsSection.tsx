@@ -9,9 +9,9 @@ type Stat =
 
 const STATS: Stat[] = [
   { kind: "count", value: 300, suffix: " Plus", label: "Sites Built" },
-  { kind: "count", value: 6, suffix: " Plus", label: "Years" },
-  { kind: "count", value: 3, suffix: "", label: "Service Areas" },
-  { kind: "text", text: "Wix Marketplace Partner" },
+  { kind: "count", value: 4, suffix: "", label: "Service Areas" },
+  { kind: "count", value: 3, suffix: "", label: "Google, HubSpot and Meta Certifications" },
+  { kind: "text", text: "Toast, Square and Clover Specialist" },
 ];
 
 /**

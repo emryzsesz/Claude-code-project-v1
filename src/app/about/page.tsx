@@ -8,6 +8,8 @@ import SectionReveal, {
   SectionTransitionStyle,
 } from "@/components/motion/SectionReveal";
 import PixelAccent from "@/components/PixelAccent";
+import Button from "@/components/Button";
+import { WHATSAPP_AUDIT_URL } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "About",
@@ -15,13 +17,24 @@ export const metadata: Metadata = {
     "Emryz Digital is a small team focused on websites, POS solutions, and author growth. Learn about our approach and the platforms we work in.",
 };
 
-const platforms = ["Wix", "Squarespace", "Toast", "Square", "Amazon", "Goodreads"];
+const platforms = [
+  "Wix",
+  "Squarespace",
+  "WordPress",
+  "Toast",
+  "Square",
+  "Clover",
+  "DoorDash",
+  "Uber Eats",
+  "Amazon",
+  "Goodreads",
+];
 
 const values = [
   {
     title: "Depth over breadth",
     description:
-      "We chose three focus areas on purpose. That focus lets us go deep on Wix, Squarespace, Toast, and Square instead of spreading thin across dozens of tools.",
+      "We chose four focus areas on purpose. That focus lets us go deep on Wix, Squarespace, Toast, Square and AI video instead of spreading thin across dozens of tools.",
   },
   {
     title: "Plain language",
@@ -48,10 +61,56 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About Emryz Digital"
         title="Websites. POS solutions. Growth."
-        description="A small team built around one idea. Small businesses and independent authors deserve the same level of digital support that large companies take for granted."
+        description="Built around one idea. Small businesses and independent authors deserve the same level of digital support that large companies take for granted."
         videoSrc="/video/author-growth.mp4"
         posterSrc="/video/author-growth-poster.jpg"
       />
+
+      <Section>
+        <div className="grid items-center gap-12 lg:grid-cols-[320px_1fr]">
+          <Reveal className="mx-auto w-56 sm:w-72 lg:w-full">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/founder/emmanuel-okodogbe.webp"
+              alt="Emmanuel Okodogbe, founder of Emryz Digital"
+              width={640}
+              height={640}
+              className="h-auto w-full rounded-full shadow-[0_24px_48px_-16px_rgba(15,45,76,0.25)]"
+            />
+          </Reveal>
+          <Reveal>
+            <p className="text-sm font-semibold uppercase tracking-widest text-green">
+              Meet the founder
+            </p>
+            <h2 className="mt-4 text-3xl font-semibold text-navy sm:text-4xl">
+              Hi, I&apos;m Emmanuel Okodogbe
+            </h2>
+            <p className="mt-4 text-base leading-7 text-navy/70">
+              I started Emryz Digital to give small businesses and authors
+              the kind of setup big companies take for granted: a website
+              that sells, a POS that tells the truth, and video that gets
+              people to stop scrolling.
+            </p>
+            <p className="mt-4 text-base leading-7 text-navy/70">
+              I work from Lagos, Nigeria with clients in the US, the UK and
+              beyond, on your business hours. When you hire Emryz Digital,
+              you talk to me, the person doing the work.
+            </p>
+            <p className="mt-4 text-base leading-7 text-navy/70">
+              Certified by Google (Ads Video), HubSpot (Digital Marketing)
+              and Meta (Digital Marketing Associate).
+            </p>
+            <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+              <Button href={WHATSAPP_AUDIT_URL} variant="primary">
+                Book a Free Audit on WhatsApp
+              </Button>
+              <Button href="https://www.linkedin.com/in/emryz/" variant="ghost">
+                Connect on LinkedIn
+              </Button>
+            </div>
+          </Reveal>
+        </div>
+      </Section>
 
       <SectionReveal style={transitionStyles[0]}>
         <Section className="overflow-hidden bg-mist">
@@ -64,9 +123,9 @@ export default function AboutPage() {
               What drives the work
             </h2>
             <p className="mt-4 text-base leading-7 text-navy/70">
-              We focus on three areas where we can make the biggest
-              difference: websites, point of sale systems, and book
-              promotion. That focus means we know our tools well and we do
+              We focus on four areas where we can make the biggest
+              difference: websites, point of sale systems, AI video, and
+              book promotion. That focus means we know our tools well and we do
               not waste your time or your budget learning on the job.
             </p>
           </Reveal>

@@ -8,7 +8,7 @@ import Reveal from "@/components/motion/Reveal";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Tell Emryz Digital about your website, POS, or author growth project. We will get back to you within one business day.",
+    "Tell Emryz Digital about your website, POS, AI video, or author growth project. We will get back to you within one business day.",
 };
 
 export default function ContactPage() {
@@ -48,6 +48,18 @@ export default function ContactPage() {
                     data-cursor-label="open"
                   >
                     emryzdigital@gmail.com
+                  </a>
+                </div>
+                <div>
+                  <p className="font-semibold text-white">WhatsApp (fastest)</p>
+                  <a
+                    href="https://wa.me/2348165993286"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-lime hover:text-green"
+                    data-cursor-label="open"
+                  >
+                    Chat with Emmanuel on WhatsApp
                   </a>
                 </div>
                 <div>

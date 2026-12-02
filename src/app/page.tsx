@@ -16,6 +16,7 @@ import SectionReveal, {
 } from "@/components/motion/SectionReveal";
 import PixelAccent from "@/components/PixelAccent";
 import { CheckIcon } from "@/components/icons";
+import { WHATSAPP_AUDIT_URL } from "@/lib/contact";
 
 const services = [
   {
@@ -41,6 +42,17 @@ const services = [
     posterSrc: "/video/pos-solutions-poster.jpg",
   },
   {
+    href: "/services/ai-video-ads",
+    icon: "play" as const,
+    eyebrow: "AI Video Ads and Book Trailers",
+    title: "Video that makes people stop scrolling",
+    description:
+      "We make AI video ads, product promos and cinematic book trailers for TikTok, Reels, YouTube and Meta. No film crew, no studio budget, just video built to sell.",
+    ctaLabel: "Explore AI Video Ads",
+    videoSrc: "/video/author-growth.mp4",
+    posterSrc: "/video/author-growth-poster.jpg",
+  },
+  {
     href: "/services/author-growth",
     icon: "book" as const,
     eyebrow: "Author Growth",
@@ -56,7 +68,7 @@ const services = [
 const transitionStyles: SectionTransitionStyle[] = ["wipe", "radial", "curtain"];
 
 const reasons = [
-  "Platform specialists, not generalists. We focus on Wix, Squarespace, Toast, and Square, so we know every setting and every workaround.",
+  "Platform specialists, not generalists. We focus on Wix, Squarespace, Toast, Square and Clover, so we know every setting and every workaround.",
   "Real communication. You work directly with the person doing the work, not a support queue.",
   "Built to last. We set things up so your team can manage them once we hand off the keys.",
   "Clear pricing. You know the full cost before we start a single task.",
@@ -98,7 +110,7 @@ export default function Home() {
             <div className="max-w-2xl">
               <HeroRevealItem>
                 <p className="text-sm font-semibold uppercase tracking-widest text-lime">
-                  Websites. POS Solutions. Growth.
+                  Websites. POS. AI Video. Growth.
                 </p>
               </HeroRevealItem>
               <HeroRevealItem className="mt-4">
@@ -113,14 +125,14 @@ export default function Home() {
               <HeroRevealItem className="mt-6">
                 <p className="max-w-xl text-lg leading-8 text-white/75">
                   Emryz Digital builds fast websites on Wix and Squarespace, sets
-                  up dependable POS solutions on Toast and Square, and helps
-                  authors reach more readers. One team, three ways to grow.
+                  up dependable POS on Toast, Square and Clover, and makes AI
+                  video ads and book trailers that get people watching.
                 </p>
               </HeroRevealItem>
               <HeroRevealItem className="mt-9">
                 <div className="flex flex-col gap-4 sm:flex-row">
-                  <Button href="/contact" variant="primary">
-                    Start a Project
+                  <Button href={WHATSAPP_AUDIT_URL} variant="primary">
+                    Book a Free Audit
                   </Button>
                   <Button href="#services" variant="ghost-light">
                     See Our Services
@@ -205,7 +217,16 @@ export default function Home() {
           </h2>
           <p className="mt-4 text-base leading-7 text-white/70">
             A few words from clients we have worked with across web design,
-            POS setup, and book promotion.
+            POS setup, and book promotion. Read every review on{" "}
+            <a
+              href="https://www.fiverr.com/emryz_tech"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-lime underline underline-offset-4 hover:text-green"
+            >
+              our Fiverr profile
+            </a>
+            .
           </p>
         </Reveal>
         <div className="mt-14">
@@ -214,8 +235,10 @@ export default function Home() {
       </section>
 
       <CTASection
-        heading="Ready to get started?"
-        body="Tell us about your business and we will show you exactly how we can help."
+        heading="Not sure where your business is leaking money?"
+        body="Get a free 2027 Revenue Leak Audit. We take a 10 minute look at your website, POS and online ordering, and tell you exactly what to fix."
+        buttonLabel="Book a Free Audit on WhatsApp"
+        buttonHref={WHATSAPP_AUDIT_URL}
       />
     </>
   );

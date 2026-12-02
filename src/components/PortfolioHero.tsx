@@ -8,7 +8,7 @@ import { useIsCoarsePointer } from "@/lib/useMotionTier";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
-const PILLS = ["300+ Sites", "6+ Years", "Wix Partner"];
+const PILLS = ["300+ Sites", "US and UK Clients", "Toast and Square"];
 
 const PLATFORMS = ["WIX", "SQUARESPACE", "TOAST", "SQUARE", "AMAZON", "GOODREADS"];
 
@@ -76,8 +76,8 @@ export default function PortfolioHero() {
             transition={{ delay: 1.15, duration: 0.5, ease: EASE }}
             className="mt-6 max-w-xl text-lg leading-8 text-white/70"
           >
-            300 plus sites built across Wix, Squarespace, POS, and Author
-            Growth.
+            300 plus sites built on Wix and Squarespace, plus POS setups and
+            AI video for brands and authors.
           </motion.p>
 
           <div className="mt-8 flex flex-wrap gap-3">

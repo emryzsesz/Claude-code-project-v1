@@ -5,13 +5,14 @@ import { motion, useScroll, useTransform, useReducedMotion } from "framer-motion
 import Button from "./Button";
 import VideoBackdrop from "./motion/VideoBackdrop";
 import SplitText from "./motion/SplitText";
-import { GlobeIcon, PhoneIcon, BookIcon } from "./icons";
+import { GlobeIcon, PhoneIcon, BookIcon, PlayIcon } from "./icons";
 import { useIsCoarsePointer } from "@/lib/useMotionTier";
 
 const ICONS = {
   globe: GlobeIcon,
   phone: PhoneIcon,
   book: BookIcon,
+  play: PlayIcon,
 };
 
 /**

@@ -50,6 +50,15 @@ export default function Footer() {
             </li>
             <li>
               <Link
+                href="/services/ai-video-ads"
+                className="hover:text-lime"
+                data-cursor-label="view"
+              >
+                AI Video Ads and Book Trailers
+              </Link>
+            </li>
+            <li>
+              <Link
                 href="/services/author-growth"
                 className="hover:text-lime"
                 data-cursor-label="view"

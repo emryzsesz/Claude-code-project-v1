@@ -42,15 +42,6 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     url: "https://xiomaramio.wixstudio.com/legacyresponse",
   },
   {
-    id: "squarespace-1",
-    title: "Knapsack",
-    category: "Squarespace",
-    summary:
-      "A web design agency that builds Squarespace sites for service based experts like financial advisors and wellness practices. We built their own Squarespace site around a clear growth promise, real client logos, a free guide download, and a nationwide client list. The result is a site that sells the agency the same way it sells its client work, with clear proof and a steady stream of guide downloads and booked calls.",
-    image: "/images/portfolio/squarespace-1.jpg",
-    url: "https://knapsackcreative.com/",
-  },
-  {
     id: "squarespace-2",
     title: "The Tour Pals",
     category: "Squarespace",

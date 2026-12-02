@@ -43,6 +43,7 @@ export default function Button({
   showArrow = true,
 }: ButtonProps) {
   const v = variants[variant];
+  const external = /^https?:\/\//.test(href);
   const { triggerRef, springX, springY } = useMagnetic(variant === "primary" ? 80 : 0);
 
   return (
@@ -52,6 +53,7 @@ export default function Button({
           href={href}
           className={`${base} ${v.base} ${className}`}
           data-cursor-label="open"
+          {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
         >
           <span
             aria-hidden="true"

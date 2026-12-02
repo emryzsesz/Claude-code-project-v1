@@ -7,15 +7,17 @@ const CONTACT_EMAIL = "emryzdigital@gmail.com";
 const SERVICE_OPTIONS = [
   "Web Design or Redesign",
   "POS Solutions",
+  "AI Video Ads or Book Trailer",
   "Author Growth",
+  "Free Revenue Leak Audit",
   "Not sure yet",
 ];
 
 const BUDGET_OPTIONS = [
-  "Under 1000",
-  "1000 to 3000",
-  "3000 to 7000",
-  "7000 plus",
+  "Under $1,000",
+  "$1,000 to $3,000",
+  "$3,000 to $7,000",
+  "$7,000 plus",
   "Not sure yet",
 ];
 
