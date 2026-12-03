@@ -64,6 +64,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     videoPoster: "/video/portfolio/master-fresh-toast-build-poster.jpg",
   },
   {
+    id: "pos-baguette-bistro",
+    title: "Baguette Bistro: Square POS Build",
+    category: "POS",
+    client: "Vietnamese restaurant, Square POS",
+    summary:
+      "The owner's Square account had 32 auto-generated placeholder items that didn't match her real menu, all with no set price. We cleared them and rebuilt from scratch: 53 items across 6 categories, 16 and 24 oz drink sizes, 17 modifier sets with smart rules, dining options, customer name capture and item codes that match the menu on her counter TV. She came back for a second phase: 39 Side Dish and Catering items.",
+    videoSrc: "/video/portfolio/baguette-bistro-square-build.mp4",
+    videoPoster: "/video/portfolio/baguette-bistro-square-build-poster.jpg",
+  },
+  {
     id: "pos-pizzeria-stripe",
     title: "Pizzeria: Online Payments Fix",
     category: "POS",
