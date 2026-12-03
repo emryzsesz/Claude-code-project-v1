@@ -94,6 +94,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     videoPoster: "/video/portfolio/pizzeria-poster-stripe-fix-poster.jpg",
   },
   {
+    id: "pos-lakes-easy-hire",
+    title: "Lakes Easy Hire: Booking System Setup",
+    category: "POS",
+    client: "Campervan hire, Booqable",
+    summary:
+      "A UK campervan hire business was taking bookings through a basic website. We set up Booqable as a proper booking system: the campervan as a bookable, tracked inventory item, every booking logged with pickup and return dates and times, day-based pricing, and invoices ready to send from each order.",
+    videoSrc: "/video/portfolio/lakes-easy-hire-booqable-setup.mp4",
+    videoPoster: "/video/portfolio/lakes-easy-hire-booqable-setup-poster.jpg",
+  },
+  {
     id: "pos-1",
     title: "The Wholesale Hair Guy",
     category: "POS",
