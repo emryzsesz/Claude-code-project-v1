@@ -74,6 +74,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     videoPoster: "/video/portfolio/baguette-bistro-square-build-poster.jpg",
   },
   {
+    id: "pos-world-of-desserts",
+    title: "World of Desserts: Square POS Overhaul",
+    category: "POS",
+    client: "Cafe and food truck, Square POS",
+    summary:
+      "The cafe and food truck were split across two Square locations, with devices scattered and leftover variations cluttering items. We merged everything into one cafe location, routed drinks to the barista and food to the kitchen, set up syrup and flavour modifiers, ticket numbers on every order, a spend $100 get $5 off loyalty reward, and a curated online menu customers can order from for pickup.",
+    videoSrc: "/video/portfolio/world-of-desserts-square-overhaul.mp4",
+    videoPoster: "/video/portfolio/world-of-desserts-square-overhaul-poster.jpg",
+  },
+  {
     id: "pos-pizzeria-stripe",
     title: "Pizzeria: Online Payments Fix",
     category: "POS",
