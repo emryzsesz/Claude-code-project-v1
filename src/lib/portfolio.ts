@@ -126,6 +126,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     videoPoster: "/video/portfolio/fate-beyond-prophecy-trailer-poster.jpg",
   },
   {
+    id: "author-adrienne",
+    title: "Becoming a Great Thinker",
+    category: "Author Growth",
+    client: "Adrienne Roth, Be a Great Thinker series",
+    summary:
+      "A cinematic series trailer for a five-book collection on critical thinking and the great philosophers, from Socrates and Plato to Aristotle and Confucius. Big ideas told through history, science and everyday life, ending on the full series lined up so readers see every book.",
+    videoSrc: "/video/portfolio/becoming-a-great-thinker-trailer.mp4",
+    videoPoster: "/video/portfolio/becoming-a-great-thinker-trailer-poster.jpg",
+  },
+  {
     id: "author-1",
     title: "Empires Lost: Cold War Memoir",
     category: "Author Growth",
