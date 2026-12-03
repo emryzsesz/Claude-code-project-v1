@@ -64,6 +64,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     videoPoster: "/video/portfolio/master-fresh-toast-build-poster.jpg",
   },
   {
+    id: "pos-pizzeria-stripe",
+    title: "Pizzeria: Online Payments Fix",
+    category: "POS",
+    client: "Poster POS, Poster Site and Stripe",
+    summary:
+      "An artisanal pizzeria's online card payments kept failing at checkout. We traced it in the Stripe logs to an old key still saved in Poster Site, cleared it, connected the current keys and tested end to end. Card, Apple Pay and Google Pay now work, the first live online payment went through, and the order landed in Poster POS paid by card.",
+    videoSrc: "/video/portfolio/pizzeria-poster-stripe-fix.mp4",
+    videoPoster: "/video/portfolio/pizzeria-poster-stripe-fix-poster.jpg",
+  },
+  {
     id: "pos-1",
     title: "The Wholesale Hair Guy",
     category: "POS",
