@@ -75,7 +75,7 @@ export default function AuthorGrowthPage() {
         heading="Book trailers we have made"
         intro="Cinematic trailers for real authors. Press play to watch right here."
         projects={PORTFOLIO_PROJECTS.filter(
-          (p) => p.category === "Author Growth" && p.youtubeId
+          (p) => p.category === "Author Growth" && (p.youtubeId || p.videoSrc)
         )}
       />
 

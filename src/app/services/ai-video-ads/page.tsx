@@ -58,7 +58,9 @@ const steps = [
 
 const transitionStyles: SectionTransitionStyle[] = ["wipe", "radial", "curtain"];
 
-const videos = PORTFOLIO_PROJECTS.filter((project) => project.youtubeId);
+const videos = PORTFOLIO_PROJECTS.filter(
+  (project) => project.category !== "POS" && (project.youtubeId || project.videoSrc)
+);
 
 export default function AiVideoAdsPage() {
   return (

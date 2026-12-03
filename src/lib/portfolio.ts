@@ -116,6 +116,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     videoPoster: "/video/portfolio/wholesale-hair-guy-square-build-poster.jpg",
   },
   {
+    id: "author-marko",
+    title: "The Fate Beyond Prophecy",
+    category: "Author Growth",
+    client: "Marko Prstec",
+    summary:
+      "A cinematic, documentary-style book trailer for a mystery thriller about a man who vanished after 12 years of research into ancient prophecies and secret organizations. Moody AI visuals, a narrated story and on-screen captions built to pull readers into the book.",
+    videoSrc: "/video/portfolio/fate-beyond-prophecy-trailer.mp4",
+    videoPoster: "/video/portfolio/fate-beyond-prophecy-trailer-poster.jpg",
+  },
+  {
     id: "author-1",
     title: "Empires Lost: Cold War Memoir",
     category: "Author Growth",
