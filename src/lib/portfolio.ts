@@ -68,9 +68,12 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     title: "The Wholesale Hair Guy",
     category: "POS",
     summary:
-      "An online retailer selling hair extensions, closures, and accessories at wholesale pricing, with a catalog spanning bonnets, clip ins, glue, and HD closures in a full range of textures. We set up their Square account and built out the complete item library, organized into clear reporting categories with real pricing and live stock status for every product. The result is a catalog that is actually running, ready to sell and easy for their team to keep current.",
+      "An online retailer selling hair extensions, closures, and accessories at wholesale pricing, with a catalog spanning bonnets, clip ins, glue, and HD closures in a full range of textures. We set up their Square account and built out the complete item library, organized into clear reporting categories with real pricing and live stock status for every product. The result is a catalog that is actually running, synced to their online store, ready to sell and easy for their team to keep current. Watch the walkthrough.",
+    client: "Square POS and Square Online",
     image: "/images/portfolio/pos-1.jpg",
     hoverLabel: "Square POS Setup",
+    videoSrc: "/video/portfolio/wholesale-hair-guy-square-build.mp4",
+    videoPoster: "/video/portfolio/wholesale-hair-guy-square-build-poster.jpg",
   },
   {
     id: "author-1",
