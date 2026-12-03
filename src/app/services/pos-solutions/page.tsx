@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
+import ServicePortfolio from "@/components/ServicePortfolio";
+import { PORTFOLIO_PROJECTS } from "@/lib/portfolio";
 import Section from "@/components/Section";
 import FeatureCards from "@/components/FeatureCards";
 import ComparePanel from "@/components/ComparePanel";
@@ -61,6 +63,12 @@ export default function PosSolutionsPage() {
         posterSrc="/video/pos-solutions-poster.jpg"
         ctaLabel="Start a Project"
         ctaHref="/contact"
+      />
+
+      <ServicePortfolio
+        heading="POS setups we have delivered"
+        intro="Real Toast and Square projects for restaurants and retail businesses."
+        projects={PORTFOLIO_PROJECTS.filter((p) => p.category === "POS")}
       />
 
       <SectionReveal style={transitionStyles[0]}>

@@ -78,3 +78,12 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     youtubeId: "BzMuT67WSrU",
   },
 ];
+
+/** URL-safe anchor for a project, so a link like /services/author-growth#empires-lost jumps straight to it. */
+export function projectSlug(project: Pick<PortfolioProject, "title">): string {
+  return project.title
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}

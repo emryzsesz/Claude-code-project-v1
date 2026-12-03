@@ -1,0 +1,215 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Section from "./Section";
+import Reveal, { RevealGroup, RevealItem } from "./motion/Reveal";
+import { PlayIcon, ExternalLinkIcon } from "./icons";
+import { PortfolioProject, projectSlug } from "@/lib/portfolio";
+
+type ServicePortfolioProps = {
+  eyebrow?: string;
+  heading: string;
+  intro?: string;
+  projects: PortfolioProject[];
+};
+
+function VideoPlayer({ project }: { project: PortfolioProject }) {
+  const [playing, setPlaying] = useState(false);
+  const [thumb, setThumb] = useState<"maxres" | "hq" | "failed">("maxres");
+
+  if (playing) {
+    return (
+      <iframe
+        src={`https://www.youtube-nocookie.com/embed/${project.youtubeId}?autoplay=1&rel=0`}
+        title={project.title}
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowFullScreen
+        className="absolute inset-0 h-full w-full"
+      />
+    );
+  }
+
+  return (
+    <button
+      type="button"
+      onClick={() => setPlaying(true)}
+      aria-label={`Play ${project.title}`}
+      data-cursor-label="play"
+      className="group absolute inset-0"
+    >
+      {thumb !== "failed" && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={`https://img.youtube.com/vi/${project.youtubeId}/${thumb === "maxres" ? "maxresdefault" : "hqdefault"}.jpg`}
+          alt=""
+          loading="lazy"
+          onError={() => setThumb(thumb === "maxres" ? "hq" : "failed")}
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+      )}
+      <span className="absolute inset-0 flex items-center justify-center bg-navy/20 transition-colors duration-200 group-hover:bg-navy/40">
+        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white/95 text-navy shadow-lg transition-transform duration-200 group-hover:scale-110">
+          <PlayIcon className="ml-1 h-7 w-7" />
+        </span>
+      </span>
+    </button>
+  );
+}
+
+function CopyLinkButton({ slug }: { slug: string }) {
+  const [copied, setCopied] = useState(false);
+
+  const copy = async () => {
+    const link = `${window.location.origin}${window.location.pathname}#${slug}`;
+    try {
+      await navigator.clipboard.writeText(link);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      window.location.hash = slug;
+    }
+  };
+
+  return (
+    <button
+      type="button"
+      onClick={copy}
+      className="text-sm font-semibold text-navy/50 hover:text-green"
+      data-cursor-label="copy"
+    >
+      {copied ? "Link copied" : "Copy link"}
+    </button>
+  );
+}
+
+function ProjectCard({
+  project,
+  highlighted,
+}: {
+  project: PortfolioProject;
+  highlighted: boolean;
+}) {
+  const slug = projectSlug(project);
+  const isVideo = Boolean(project.youtubeId);
+
+  return (
+    <article
+      id={slug}
+      className={`flex h-full scroll-mt-28 flex-col overflow-hidden rounded-2xl border bg-white transition-shadow duration-500 ${
+        highlighted
+          ? "border-green shadow-[0_0_0_3px_rgba(84,126,38,0.35)]"
+          : "border-border-soft"
+      }`}
+    >
+      <div className="relative aspect-video bg-gradient-to-br from-navy to-navy-dark">
+        {isVideo ? (
+          <VideoPlayer project={project} />
+        ) : project.image ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={project.image}
+            alt={`${project.title} project screenshot`}
+            loading="lazy"
+            className="absolute inset-0 h-full w-full object-cover object-top"
+          />
+        ) : null}
+        {project.hoverLabel && !isVideo && (
+          <span className="absolute left-3 top-3 rounded-full bg-navy/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-wide text-white">
+            {project.hoverLabel}
+          </span>
+        )}
+      </div>
+      <div className="flex flex-1 flex-col p-6">
+        <p className="text-xs font-semibold uppercase tracking-wide text-green">
+          {project.category}
+        </p>
+        <h3 className="mt-2 text-xl font-semibold text-navy">{project.title}</h3>
+        {project.client && (
+          <p className="mt-1 text-sm font-medium text-navy/50">{project.client}</p>
+        )}
+        <p className="mt-3 flex-1 text-sm leading-6 text-navy/70">
+          {project.summary}
+        </p>
+        <div className="mt-5 flex items-center justify-between gap-4">
+          {project.url ? (
+            <a
+              href={project.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cursor-label="view"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-green hover:text-green-dark"
+            >
+              Visit live site
+              <ExternalLinkIcon className="h-3.5 w-3.5" />
+            </a>
+          ) : (
+            <span />
+          )}
+          <CopyLinkButton slug={slug} />
+        </div>
+      </div>
+    </article>
+  );
+}
+
+/**
+ * Portfolio section shown straight after the hero on each service page.
+ * Every card has its own anchor, so a link such as
+ * /services/author-growth#empires-lost-cold-war-memoir opens the page
+ * scrolled to that project and briefly highlights it.
+ */
+export default function ServicePortfolio({
+  eyebrow = "Portfolio",
+  heading,
+  intro,
+  projects,
+}: ServicePortfolioProps) {
+  const [hash, setHash] = useState("");
+
+  useEffect(() => {
+    const read = () => setHash(window.location.hash.replace("#", ""));
+    read();
+    window.addEventListener("hashchange", read);
+    return () => window.removeEventListener("hashchange", read);
+  }, []);
+
+  useEffect(() => {
+    if (!hash) return;
+    const el = document.getElementById(hash);
+    if (!el) return;
+    const t = setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 400);
+    const clear = setTimeout(() => setHash(""), 4000);
+    return () => {
+      clearTimeout(t);
+      clearTimeout(clear);
+    };
+  }, [hash]);
+
+  if (projects.length === 0) return null;
+
+  return (
+    <Section>
+      <Reveal>
+        <p className="text-sm font-semibold uppercase tracking-widest text-green">
+          {eyebrow}
+        </p>
+        <h2 className="mt-3 text-3xl font-semibold text-navy sm:text-4xl">
+          {heading}
+        </h2>
+        {intro && (
+          <p className="mt-4 max-w-2xl text-base leading-7 text-navy/70">{intro}</p>
+        )}
+      </Reveal>
+      <RevealGroup className="mt-10 grid gap-8 md:grid-cols-2">
+        {projects.map((project) => (
+          <RevealItem key={project.id}>
+            <ProjectCard
+              project={project}
+              highlighted={hash === projectSlug(project)}
+            />
+          </RevealItem>
+        ))}
+      </RevealGroup>
+    </Section>
+  );
+}

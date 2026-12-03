@@ -9,6 +9,7 @@ import SectionReveal, {
   SectionTransitionStyle,
 } from "@/components/motion/SectionReveal";
 import { PORTFOLIO_PROJECTS } from "@/lib/portfolio";
+import ServicePortfolio from "@/components/ServicePortfolio";
 import { WHATSAPP_VIDEO_URL } from "@/lib/contact";
 
 export const metadata: Metadata = {
@@ -72,53 +73,14 @@ export default function AiVideoAdsPage() {
         ctaHref={WHATSAPP_VIDEO_URL}
       />
 
-      <SectionReveal style={transitionStyles[0]}>
-        <Section className="bg-mist">
-          <Reveal>
-            <h2 className="text-3xl font-semibold text-navy sm:text-4xl">
-              Recent work
-            </h2>
-            <p className="mt-4 max-w-2xl text-base leading-7 text-navy/70">
-              Real projects for real clients. Click any video to watch it on
-              YouTube.
-            </p>
-          </Reveal>
-          <RevealGroup className="mt-10 grid gap-8 sm:grid-cols-2">
-            {videos.map((video) => (
-              <RevealItem key={video.id}>
-                <a
-                  href={`https://youtu.be/${video.youtubeId}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group block overflow-hidden rounded-2xl border border-border-soft bg-white"
-                  data-cursor-label="play"
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={`https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg`}
-                    alt={`${video.title} video`}
-                    loading="lazy"
-                    className="aspect-video w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
-                  <div className="p-6">
-                    <h3 className="text-xl font-semibold text-navy">
-                      {video.title}
-                    </h3>
-                    {video.client && (
-                      <p className="mt-1 text-sm font-semibold text-green">
-                        {video.client}
-                      </p>
-                    )}
-                  </div>
-                </a>
-              </RevealItem>
-            ))}
-          </RevealGroup>
-        </Section>
-      </SectionReveal>
+      <ServicePortfolio
+        heading="AI video ads and trailers we have made"
+        intro="Real projects for real clients. Press play to watch right here."
+        projects={videos}
+      />
 
       <SectionReveal style={transitionStyles[1]}>
-        <Section>
+        <Section className="bg-mist">
           <Reveal>
             <h2 className="text-3xl font-semibold text-navy sm:text-4xl">
               What you get
@@ -131,7 +93,7 @@ export default function AiVideoAdsPage() {
       </SectionReveal>
 
       <SectionReveal style={transitionStyles[2]}>
-        <Section className="bg-mist">
+        <Section>
           <Reveal>
             <h2 className="text-3xl font-semibold text-navy sm:text-4xl">
               Who this is for

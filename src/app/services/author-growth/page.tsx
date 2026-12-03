@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
+import ServicePortfolio from "@/components/ServicePortfolio";
+import { PORTFOLIO_PROJECTS } from "@/lib/portfolio";
 import Section from "@/components/Section";
 import FeatureCards from "@/components/FeatureCards";
 import ProcessSteps from "@/components/ProcessSteps";
@@ -67,6 +69,14 @@ export default function AuthorGrowthPage() {
         posterSrc="/video/author-growth-poster.jpg"
         ctaLabel="Start a Project"
         ctaHref="/contact"
+      />
+
+      <ServicePortfolio
+        heading="Book trailers we have made"
+        intro="Cinematic trailers for real authors. Press play to watch right here."
+        projects={PORTFOLIO_PROJECTS.filter(
+          (p) => p.category === "Author Growth" && p.youtubeId
+        )}
       />
 
       <SectionReveal style={transitionStyles[0]}>

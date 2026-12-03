@@ -80,11 +80,6 @@ export default function Footer() {
               </Link>
             </li>
             <li>
-              <Link href="/portfolio" className="hover:text-lime" data-cursor-label="view">
-                Portfolio
-              </Link>
-            </li>
-            <li>
               <Link href="/contact" className="hover:text-lime" data-cursor-label="view">
                 Contact
               </Link>

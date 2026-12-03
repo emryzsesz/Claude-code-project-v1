@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
+import ServicePortfolio from "@/components/ServicePortfolio";
+import { PORTFOLIO_PROJECTS } from "@/lib/portfolio";
 import Section from "@/components/Section";
 import FeatureCards from "@/components/FeatureCards";
 import ComparePanel from "@/components/ComparePanel";
@@ -61,6 +63,14 @@ export default function WebDesignPage() {
         posterSrc="/video/web-design-poster.jpg"
         ctaLabel="Start a Project"
         ctaHref="/contact"
+      />
+
+      <ServicePortfolio
+        heading="Websites we have built"
+        intro="Live sites for real clients on Wix and Squarespace. Click any project to visit it."
+        projects={PORTFOLIO_PROJECTS.filter(
+          (p) => p.category === "Wix" || p.category === "Squarespace"
+        )}
       />
 
       <SectionReveal style={transitionStyles[0]}>
