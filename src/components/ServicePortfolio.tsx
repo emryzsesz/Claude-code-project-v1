@@ -91,6 +91,7 @@ function ProjectCard({
 }) {
   const slug = projectSlug(project);
   const isVideo = Boolean(project.youtubeId);
+  const isLocalVideo = Boolean(project.videoSrc);
 
   return (
     <article
@@ -102,7 +103,16 @@ function ProjectCard({
       }`}
     >
       <div className="relative aspect-video bg-gradient-to-br from-navy to-navy-dark">
-        {isVideo ? (
+        {isLocalVideo ? (
+          <video
+            src={project.videoSrc}
+            poster={project.videoPoster}
+            controls
+            playsInline
+            preload="metadata"
+            className="absolute inset-0 h-full w-full bg-navy object-contain"
+          />
+        ) : isVideo ? (
           <VideoPlayer project={project} />
         ) : project.image ? (
           // eslint-disable-next-line @next/next/no-img-element
@@ -113,7 +123,7 @@ function ProjectCard({
             className="absolute inset-0 h-full w-full object-cover object-top"
           />
         ) : null}
-        {project.hoverLabel && !isVideo && (
+        {project.hoverLabel && !isVideo && !isLocalVideo && (
           <span className="absolute left-3 top-3 rounded-full bg-navy/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-wide text-white">
             {project.hoverLabel}
           </span>

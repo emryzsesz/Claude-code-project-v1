@@ -15,6 +15,9 @@ export type PortfolioProject = {
   image?: string;
   client?: string;
   youtubeId?: string;
+  /** Self-hosted video under /public, played inline. */
+  videoSrc?: string;
+  videoPoster?: string;
   url?: string;
   hoverLabel?: string;
 };
@@ -49,6 +52,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       "A VIP theme park tour company guiding families through Disney, Universal, and Epic Universe parks across Florida and California. We built a vibrant Squarespace site with a free trip planning call, real guest testimonials, and a results strip showing over 500 VIP tours delivered a year, a 98 percent satisfaction rate, and over 200 reviews. The result is a site that turns a big, once in a lifetime trip decision into an easy booked call.",
     image: "/images/portfolio/squarespace-2.jpg",
     url: "https://www.thetourpals.com/",
+  },
+  {
+    id: "pos-master-fresh",
+    title: "Master Fresh: Toast Menu Build",
+    category: "POS",
+    client: "Master Fresh, Toast POS",
+    summary:
+      "This restaurant's Toast account had every dish set up as its own separate menu, which made the staff screen and reports hard to use. We cleared it out and rebuilt it properly: one master menu, clear Food and Drinks groups, 7 dishes and 8 drinks with the right pricing, 84 changes checked and published. Watch the full build from day one to live menu.",
+    videoSrc: "/video/portfolio/master-fresh-toast-build.mp4",
+    videoPoster: "/video/portfolio/master-fresh-toast-build-poster.jpg",
   },
   {
     id: "pos-1",
