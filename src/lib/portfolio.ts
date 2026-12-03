@@ -136,6 +136,36 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     videoPoster: "/video/portfolio/becoming-a-great-thinker-trailer-poster.jpg",
   },
   {
+    id: "author-living-light",
+    title: "Living in the Light",
+    category: "Author Growth",
+    client: "Byron Edwards",
+    summary:
+      "A vertical trailer for a story of faith, purpose and transformation, following a man whose search for answers takes him through pain and back into the light. Warm cinematic visuals and bold captions made for TikTok, Reels and Shorts, ending on the book and where to buy it.",
+    videoSrc: "/video/portfolio/living-in-the-light-trailer.mp4",
+    videoPoster: "/video/portfolio/living-in-the-light-trailer-poster.jpg",
+  },
+  {
+    id: "author-hidden-simulation",
+    title: "The Hidden Simulation",
+    category: "Author Growth",
+    client: "Book trailer",
+    summary:
+      "A dark, documentary-style trailer built around a mysterious author whose identity can't be verified. Archive-style footage, slow reveals and minimal captions create a sense of unease that makes readers want to open the book.",
+    videoSrc: "/video/portfolio/hidden-simulation-trailer.mp4",
+    videoPoster: "/video/portfolio/hidden-simulation-trailer-poster.jpg",
+  },
+  {
+    id: "author-empires-rosenberg",
+    title: "Empires Lost: The Rosenberg Case",
+    category: "Author Growth",
+    client: "Michael G. Bergen, The Rutherford Chronicles Part 4",
+    summary:
+      "One episode from a series of short vertical trailers for a Cold War memoir. This one retells the 1953 Rosenberg spy case, from arrest and trial to the public outcry, then hands off to the book. Built to hook history readers on TikTok, Reels and Shorts.",
+    videoSrc: "/video/portfolio/empires-lost-rosenberg-trailer.mp4",
+    videoPoster: "/video/portfolio/empires-lost-rosenberg-trailer-poster.jpg",
+  },
+  {
     id: "author-1",
     title: "Empires Lost: Cold War Memoir",
     category: "Author Growth",
