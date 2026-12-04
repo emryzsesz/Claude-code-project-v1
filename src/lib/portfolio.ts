@@ -36,6 +36,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     summary:
       "A company that helps homeowners, heirs, and estate representatives recover unclaimed surplus funds after a foreclosure or tax sale. We built a full Wix site that explains the recovery process in plain language, walks visitors through eligibility, and backs every claim with trust signals and an FAQ. The result is a clear path from a visitor asking if they are owed money to a submitted eligibility check.",
     image: "/images/portfolio/wix-2.jpg",
+    gallery: ["/images/portfolio/full/proceeds-solution.webp"],
     url: "https://www.proceedssolution.com/",
   },
   {
@@ -45,6 +46,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     summary:
       "A nonprofit software company behind three connected products, aKinder Volunteer, aKinder Wellness, and aKinder Chat, each aimed at strengthening community health and volunteer engagement. We built a Wix Studio site that introduces all three products clearly, backs the mission with a founder quote, and gives nonprofits an easy path to request a demo. The result is a site that turns a broad mission into three understandable offers nonprofits can act on.",
     image: "/images/portfolio/wix-1.jpg",
+    gallery: ["/images/portfolio/full/legacy-response.webp"],
     url: "https://xiomaramio.wixstudio.com/legacyresponse",
   },
   {
@@ -54,6 +56,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     summary:
       "A VIP theme park tour company guiding families through Disney, Universal, and Epic Universe parks across Florida and California. We built a vibrant Squarespace site with a free trip planning call, real guest testimonials, and a results strip showing over 500 VIP tours delivered a year, a 98 percent satisfaction rate, and over 200 reviews. The result is a site that turns a big, once in a lifetime trip decision into an easy booked call.",
     image: "/images/portfolio/squarespace-2.jpg",
+    gallery: ["/images/portfolio/full/the-tour-pals.webp"],
     url: "https://www.thetourpals.com/",
   },
   {
