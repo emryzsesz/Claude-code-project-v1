@@ -67,9 +67,9 @@ export default function WebDesignPage() {
 
       <ServicePortfolio
         heading="Websites we have built"
-        intro="Live sites for real clients on Wix and Squarespace. Click any project to visit it."
+        intro="Client websites and concept designs on Wix, Squarespace and WordPress. Click any project to see the full website."
         projects={PORTFOLIO_PROJECTS.filter(
-          (p) => p.category === "Wix" || p.category === "Squarespace"
+          (p) => p.category === "Wix" || p.category === "Squarespace" || p.category === "Website"
         )}
       />
 

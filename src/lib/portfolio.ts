@@ -4,6 +4,7 @@ export const PORTFOLIO_CATEGORIES = [
   "POS",
   "Author Growth",
   "AI Video",
+  "Website",
 ] as const;
 
 export type PortfolioCategory = (typeof PORTFOLIO_CATEGORIES)[number];
@@ -58,6 +59,66 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     image: "/images/portfolio/squarespace-2.jpg",
     gallery: ["/images/portfolio/full/the-tour-pals.webp"],
     url: "https://www.thetourpals.com/",
+  },
+  {
+    id: "web-aura",
+    title: "Aura & Atelier: Interior Design Studio",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "A warm, editorial website concept for an interior design studio: curated collections, an end-to-end services section, a before and after slider, a room inspiration gallery, shoppable decor and a project enquiry form.",
+    image: "/images/portfolio/aura-atelier.webp",
+    gallery: ["/images/portfolio/full/aura-atelier.webp"],
+  },
+  {
+    id: "web-pro-kraft",
+    title: "Pro Kraft Cleaning",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "A bold, conversion-focused website for a residential and commercial cleaning company: trust stats, service cards, a three-step booking flow, before and after results and customer reviews, all leading to Book Now.",
+    image: "/images/portfolio/pro-kraft.webp",
+    gallery: ["/images/portfolio/full/pro-kraft-1.webp", "/images/portfolio/full/pro-kraft-2.webp"],
+  },
+  {
+    id: "web-ember-ash",
+    title: "Ember & Ash: Street Food Truck",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "A dark, appetite-first website concept for a food truck: best sellers with prices, the full menu, the story behind the truck, reviews and Order Now buttons throughout.",
+    image: "/images/portfolio/ember-ash.webp",
+    gallery: ["/images/portfolio/full/ember-ash.webp"],
+  },
+  {
+    id: "web-velvet-crown",
+    title: "Velvet Crown: Luxury Hair Salon",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "An elegant salon website concept: signature services, a drag-to-reveal transformation slider, stylist profiles, three pricing packages, bridal services and an online booking form.",
+    image: "/images/portfolio/velvet-crown.webp",
+    gallery: ["/images/portfolio/full/velvet-crown.webp"],
+  },
+  {
+    id: "web-form-club",
+    title: "Form Club: Fitness Coaching",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "An energetic fitness website concept built around a 7-day reset offer: simple programs, a three-step how-it-works section and strong Start Your Reset calls to action.",
+    image: "/images/portfolio/form-club.webp",
+    gallery: ["/images/portfolio/full/form-club.webp"],
+  },
+  {
+    id: "web-thrivewell",
+    title: "ThriveWell: Health Coaching",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "A calm wellness coaching website concept: coaching programs, a four-step path to results, client stories, coach profile, three pricing tiers, a 21-day challenge and a consultation booking form.",
+    image: "/images/portfolio/thrivewell.webp",
+    gallery: ["/images/portfolio/full/thrivewell.webp"],
   },
   {
     id: "pos-master-fresh",
