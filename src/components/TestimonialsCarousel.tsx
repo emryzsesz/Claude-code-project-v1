@@ -49,6 +49,13 @@ const TESTIMONIALS: Testimonial[] = [
   },
   {
     quote:
+      "Great experience working with him! He was very responsive, patient, and willing to work through multiple revisions with us. We had some specific requirements for the product visuals, and he was always helpful in making adjustments based on our feedback.",
+    name: "Skincare Brand",
+    role: "AI Product Video Ad Client",
+    rating: 4,
+  },
+  {
+    quote:
       "I had a wonderful experience working with Emmanuel on creating a cinematic video for my upcoming book. He was professional, patient, and very open to feedback throughout the process.",
     name: "Alpha S.",
     role: "Book Trailer Client",
