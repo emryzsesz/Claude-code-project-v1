@@ -49,6 +49,13 @@ const TESTIMONIALS: Testimonial[] = [
   },
   {
     quote:
+      "Emmanuel was exceptional. I came to him with quite a complex situation, and he approached it with patience, care, and a real understanding of what I was trying to achieve. He did extensive research and made what initially felt like a difficult process much easier to understand. I can work with my business plan now with ease.",
+    name: "Evita",
+    role: "Business Plan and Brand Strategy Client",
+    rating: 5,
+  },
+  {
+    quote:
       "Great experience working with him! He was very responsive, patient, and willing to work through multiple revisions with us. We had some specific requirements for the product visuals, and he was always helpful in making adjustments based on our feedback.",
     name: "Skincare Brand",
     role: "AI Product Video Ad Client",
