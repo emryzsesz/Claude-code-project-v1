@@ -166,6 +166,46 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     videoPoster: "/video/portfolio/empires-lost-rosenberg-trailer-poster.jpg",
   },
   {
+    id: "author-looting",
+    title: "The Looting of America",
+    category: "Author Growth",
+    client: "Richard Lira",
+    summary:
+      "A cinematic nonfiction trailer on power, money and government waste. Dark Capitol skylines, boardrooms and struggling families build the case, ending on a clean book reveal with the author's website and call to action.",
+    videoSrc: "/video/portfolio/looting-of-america-trailer.mp4",
+    videoPoster: "/video/portfolio/looting-of-america-trailer-poster.jpg",
+  },
+  {
+    id: "author-ana",
+    title: "Ana",
+    category: "Author Growth",
+    client: "Sanjib Das, JK Publications",
+    summary:
+      "A vertical trailer for a World War II historical novel of love, loss and hope: a family torn apart in the bombing of Kassel and a long road back to reunion. Built as a pre-launch teaser ending on Releasing Soon.",
+    videoSrc: "/video/portfolio/ana-trailer.mp4",
+    videoPoster: "/video/portfolio/ana-trailer-poster.jpg",
+  },
+  {
+    id: "author-dead-sky",
+    title: "Dead Sky",
+    category: "Author Growth",
+    client: "Justin Bell and Mike Kraus, Falling Shadows Book Six",
+    summary:
+      "A high-action trailer for a post-apocalyptic thriller: an attack on Washington, a nation in chaos and a fight to survive. Explosive AI visuals paced like a film trailer, ending on the cover and Available Now.",
+    videoSrc: "/video/portfolio/dead-sky-trailer.mp4",
+    videoPoster: "/video/portfolio/dead-sky-trailer-poster.jpg",
+  },
+  {
+    id: "author-vanished",
+    title: "Vanished",
+    category: "Author Growth",
+    client: "Mark Stephen Oneal",
+    summary:
+      "A gritty mystery trailer with glitch text, security-camera footage and a tense voiceover, built around a disappearance and the secrets behind it. Ends on the cover and the author's website.",
+    videoSrc: "/video/portfolio/vanished-trailer.mp4",
+    videoPoster: "/video/portfolio/vanished-trailer-poster.jpg",
+  },
+  {
     id: "author-1",
     title: "Empires Lost: Cold War Memoir",
     category: "Author Growth",
