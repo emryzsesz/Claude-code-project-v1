@@ -21,6 +21,8 @@ export type PortfolioProject = {
   videoPoster?: string;
   url?: string;
   hoverLabel?: string;
+  /** Full-length screenshots shown in the pop-up viewer, top to bottom. */
+  gallery?: string[];
 };
 
 /**
@@ -33,7 +35,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: "Wix",
     summary:
       "A company that helps homeowners, heirs, and estate representatives recover unclaimed surplus funds after a foreclosure or tax sale. We built a full Wix site that explains the recovery process in plain language, walks visitors through eligibility, and backs every claim with trust signals and an FAQ. The result is a clear path from a visitor asking if they are owed money to a submitted eligibility check.",
-    image: "/images/portfolio/wix-1.jpg",
+    image: "/images/portfolio/wix-2.jpg",
     url: "https://www.proceedssolution.com/",
   },
   {
@@ -42,7 +44,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: "Wix",
     summary:
       "A nonprofit software company behind three connected products, aKinder Volunteer, aKinder Wellness, and aKinder Chat, each aimed at strengthening community health and volunteer engagement. We built a Wix Studio site that introduces all three products clearly, backs the mission with a founder quote, and gives nonprofits an easy path to request a demo. The result is a site that turns a broad mission into three understandable offers nonprofits can act on.",
-    image: "/images/portfolio/wix-2.jpg",
+    image: "/images/portfolio/wix-1.jpg",
     url: "https://xiomaramio.wixstudio.com/legacyresponse",
   },
   {
