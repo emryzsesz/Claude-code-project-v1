@@ -60,10 +60,10 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="About Emryz Digital"
-        title="Websites. POS solutions. Growth."
+        title="Websites. POS. AI video. Growth."
         description="Built around one idea. Small businesses and independent authors deserve the same level of digital support that large companies take for granted."
-        videoSrc="/video/author-growth.mp4"
-        posterSrc="/video/author-growth-poster.jpg"
+        videoSrc="/video/about.mp4"
+        posterSrc="/video/about-poster.jpg"
       />
 
       <Section>
