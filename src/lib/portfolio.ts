@@ -463,6 +463,78 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     videoPoster: "/video/portfolio/claim-concepts-ad-poster.jpg",
   },
   {
+    id: "ai-riggs-london",
+    title: "Riggs London: Men's Grooming Ad",
+    category: "AI Video",
+    summary:
+      "A cinematic morning-routine ad for a men's fragrance and grooming line: wake up, shave, spray, suit up, walk into the office, then a clean product hero shot. Voiceover and lower-thirds included.",
+    videoSrc: "/video/portfolio/riggs-london-ad.mp4",
+    videoPoster: "/video/portfolio/riggs-london-ad-poster.jpg",
+  },
+  {
+    id: "ai-emryz-kitchen",
+    title: "Emryz Kitchen: Restaurant Promo",
+    category: "AI Video",
+    summary:
+      "A fast, appetite-driven restaurant promo: sizzling close-ups, burgers built layer by layer, city diners and flame-finished dishes, with bold kinetic captions and a logo reveal.",
+    videoSrc: "/video/portfolio/emryz-kitchen-ad.mp4",
+    videoPoster: "/video/portfolio/emryz-kitchen-ad-poster.jpg",
+  },
+  {
+    id: "ai-kazy-kitchen",
+    title: "Kazy Kitchen: Restaurant Promo",
+    category: "AI Video",
+    summary:
+      "A high-energy restaurant ad with chef reactions, flame grills, tacos, shakes and a packed dining room, cut to captions that sell the vibe as much as the food.",
+    videoSrc: "/video/portfolio/kazy-kitchen-ad.mp4",
+    videoPoster: "/video/portfolio/kazy-kitchen-ad-poster.jpg",
+  },
+  {
+    id: "ai-timeless-beauty",
+    title: "Timeless Beauty: Jewelry Ad",
+    category: "AI Video",
+    summary:
+      "A vertical luxury jewelry ad: rings, bracelets and earrings on a model in a gele, soft glam close-ups and an elegant brand card. Made for Reels and TikTok.",
+    videoSrc: "/video/portfolio/timeless-beauty-jewelry-ad.mp4",
+    videoPoster: "/video/portfolio/timeless-beauty-jewelry-ad-poster.jpg",
+  },
+  {
+    id: "ai-glovo",
+    title: "Glovo: Food Delivery Ad",
+    category: "AI Video",
+    summary:
+      "A vertical lifestyle ad for a delivery app: a busy woman's day from gym to office to car, ending in bed with her food order. Word-by-word captions keep the pace tight.",
+    videoSrc: "/video/portfolio/glovo-ad.mp4",
+    videoPoster: "/video/portfolio/glovo-ad-poster.jpg",
+  },
+  {
+    id: "ai-chowdeck",
+    title: "Chowdeck: App Promo",
+    category: "AI Video",
+    summary:
+      "A bright animated app promo walking through the order flow: search, cart, checkout and live rider tracking, ending on the brand and an Order Now call to action.",
+    videoSrc: "/video/portfolio/chowdeck-ad.mp4",
+    videoPoster: "/video/portfolio/chowdeck-ad-poster.jpg",
+  },
+  {
+    id: "ai-haunted-house",
+    title: "Haunted Mansion: AI UGC Video",
+    category: "AI Video",
+    summary:
+      "A creator-style video where an AI presenter talks to camera while exploring an eerie old mansion. Shows how AI UGC can carry a story for TikTok and YouTube.",
+    videoSrc: "/video/portfolio/haunted-house-ugc-ad.mp4",
+    videoPoster: "/video/portfolio/haunted-house-ugc-ad-poster.jpg",
+  },
+  {
+    id: "ai-yep-thats-me",
+    title: "Yep, That's Me: Story-Driven Ad",
+    category: "AI Video",
+    summary:
+      "A warm, story-led video following a schoolgirl and her mother at home and at school, with playful on-screen captions. A longer format for brand storytelling.",
+    videoSrc: "/video/portfolio/yep-thats-me-ad.mp4",
+    videoPoster: "/video/portfolio/yep-thats-me-ad-poster.jpg",
+  },
+  {
     id: "author-1",
     title: "Empires Lost: Cold War Memoir",
     category: "Author Growth",
