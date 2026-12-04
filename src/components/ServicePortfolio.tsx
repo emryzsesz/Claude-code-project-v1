@@ -216,6 +216,7 @@ function ScreenshotViewer({
       aria-label={`${project.title} full website`}
       className="fixed inset-0 z-[100] flex items-center justify-center bg-navy/70 p-3 backdrop-blur-sm sm:p-8"
       onClick={onClose}
+      data-lenis-prevent
     >
       <div
         className="flex h-full max-h-[92vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl bg-white shadow-2xl"
@@ -264,7 +265,7 @@ function ScreenshotViewer({
             </button>
           </div>
         </div>
-        <div key={project.id} className="flex-1 overflow-y-auto bg-mist px-3 py-4 sm:px-8 sm:py-6">
+        <div key={project.id} data-lenis-prevent className="flex-1 overflow-y-auto overscroll-contain bg-mist px-3 py-4 sm:px-8 sm:py-6">
           {shots.map((src, i) => (
             // eslint-disable-next-line @next/next/no-img-element
             <img
