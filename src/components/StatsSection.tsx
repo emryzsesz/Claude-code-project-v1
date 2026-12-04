@@ -8,7 +8,7 @@ type Stat =
   | { kind: "text"; text: string };
 
 const STATS: Stat[] = [
-  { kind: "count", value: 300, suffix: " Plus", label: "Sites Built" },
+  { kind: "count", value: 100, suffix: " Plus", label: "Projects Completed" },
   { kind: "count", value: 4, suffix: "", label: "Service Areas" },
   { kind: "count", value: 3, suffix: "", label: "Google, HubSpot and Meta Certifications" },
   { kind: "text", text: "Toast, Square and Clover Specialist" },
