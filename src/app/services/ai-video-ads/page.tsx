@@ -58,9 +58,10 @@ const steps = [
 
 const transitionStyles: SectionTransitionStyle[] = ["wipe", "radial", "curtain"];
 
+// Brand and product ads first, then book trailers.
 const videos = PORTFOLIO_PROJECTS.filter(
   (project) => project.category !== "POS" && (project.youtubeId || project.videoSrc)
-);
+).sort((a, b) => Number(b.category === "AI Video") - Number(a.category === "AI Video"));
 
 export default function AiVideoAdsPage() {
   return (

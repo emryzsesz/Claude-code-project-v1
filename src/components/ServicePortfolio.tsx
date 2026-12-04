@@ -11,6 +11,8 @@ type ServicePortfolioProps = {
   heading: string;
   intro?: string;
   projects: PortfolioProject[];
+  /** How many cards to show before the "Show more" button. */
+  initialCount?: number;
 };
 
 function VideoPlayer({ project }: { project: PortfolioProject }) {
@@ -173,15 +175,22 @@ export default function ServicePortfolio({
   heading,
   intro,
   projects,
+  initialCount = 6,
 }: ServicePortfolioProps) {
   const [hash, setHash] = useState("");
+  const [showAll, setShowAll] = useState(false);
 
   useEffect(() => {
-    const read = () => setHash(window.location.hash.replace("#", ""));
+    const read = () => {
+      const h = window.location.hash.replace("#", "");
+      setHash(h);
+      const idx = projects.findIndex((p) => projectSlug(p) === h);
+      if (idx >= initialCount) setShowAll(true);
+    };
     read();
     window.addEventListener("hashchange", read);
     return () => window.removeEventListener("hashchange", read);
-  }, []);
+  }, [projects, initialCount]);
 
   useEffect(() => {
     if (!hash) return;
@@ -211,7 +220,7 @@ export default function ServicePortfolio({
         )}
       </Reveal>
       <RevealGroup className="mt-10 grid gap-8 md:grid-cols-2">
-        {projects.map((project) => (
+        {(showAll ? projects : projects.slice(0, initialCount)).map((project) => (
           <RevealItem key={project.id}>
             <ProjectCard
               project={project}
@@ -220,6 +229,18 @@ export default function ServicePortfolio({
           </RevealItem>
         ))}
       </RevealGroup>
+      {projects.length > initialCount && (
+        <div className="mt-10 flex justify-center">
+          <button
+            type="button"
+            onClick={() => setShowAll((v) => !v)}
+            data-cursor-label={showAll ? "less" : "more"}
+            className="rounded-full border border-navy/20 px-6 py-3 text-sm font-semibold text-navy transition-colors hover:border-green hover:text-green"
+          >
+            {showAll ? "Show less" : `Show all ${projects.length} projects`}
+          </button>
+        </div>
+      )}
     </Section>
   );
 }

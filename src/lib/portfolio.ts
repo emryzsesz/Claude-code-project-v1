@@ -3,6 +3,7 @@ export const PORTFOLIO_CATEGORIES = [
   "Squarespace",
   "POS",
   "Author Growth",
+  "AI Video",
 ] as const;
 
 export type PortfolioCategory = (typeof PORTFOLIO_CATEGORIES)[number];
@@ -204,6 +205,136 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       "A gritty mystery trailer with glitch text, security-camera footage and a tense voiceover, built around a disappearance and the secrets behind it. Ends on the cover and the author's website.",
     videoSrc: "/video/portfolio/vanished-trailer.mp4",
     videoPoster: "/video/portfolio/vanished-trailer-poster.jpg",
+  },
+  {
+    id: "author-war-of-colors",
+    title: "The War of Colors",
+    category: "Author Growth",
+    client: "Marcel Robinson",
+    summary:
+      "A cinematic thriller trailer about America sliding into a second civil war: burning cities, closed borders and a father trying to get his family out. Ends on the cover with Amazon, Barnes and Noble and Apple Books.",
+    videoSrc: "/video/portfolio/war-of-colors-trailer.mp4",
+    videoPoster: "/video/portfolio/war-of-colors-trailer-poster.jpg",
+  },
+  {
+    id: "author-human-code",
+    title: "Human Code",
+    category: "Author Growth",
+    client: "Amr Fowzy",
+    summary:
+      "A tech thriller trailer about the data trail we leave every time we unlock a phone or search online. Glitchy visuals and fast captions build tension before the cover reveal.",
+    videoSrc: "/video/portfolio/human-code-trailer.mp4",
+    videoPoster: "/video/portfolio/human-code-trailer-poster.jpg",
+  },
+  {
+    id: "author-first-responders",
+    title: "First Responders",
+    category: "Author Growth",
+    client: "C.B. Garris",
+    summary:
+      "An emotional trailer honouring firefighters and paramedics: the calls they answer, the friends they lose and the next shift they still show up for.",
+    videoSrc: "/video/portfolio/first-responders-trailer.mp4",
+    videoPoster: "/video/portfolio/first-responders-trailer-poster.jpg",
+  },
+  {
+    id: "author-precipice",
+    title: "The Precipice",
+    category: "Author Growth",
+    client: "Sebastian Scott, The Worlds of Paladium",
+    summary:
+      "An epic fantasy trailer: a stolen relic, a world-consuming darkness and one unlikely hope. Sweeping AI landscapes paced like a film trailer.",
+    videoSrc: "/video/portfolio/the-precipice-trailer.mp4",
+    videoPoster: "/video/portfolio/the-precipice-trailer-poster.jpg",
+  },
+  {
+    id: "author-chasing-vincent",
+    title: "Chasing Vincent",
+    category: "Author Growth",
+    client: "Douglas Scott Ross",
+    summary:
+      "A pre-launch mystery trailer: a woman, a powerful family and a painting that shouldn't exist. Built as a Coming Soon teaser.",
+    videoSrc: "/video/portfolio/chasing-vincent-trailer.mp4",
+    videoPoster: "/video/portfolio/chasing-vincent-trailer-poster.jpg",
+  },
+  {
+    id: "author-sublime-dominion",
+    title: "Sublime Dominion",
+    category: "Author Growth",
+    client: "Maria Ian",
+    summary:
+      "A dark fantasy trailer of secrets, chains and visions, building to a final reveal of the cover.",
+    videoSrc: "/video/portfolio/sublime-dominion-trailer.mp4",
+    videoPoster: "/video/portfolio/sublime-dominion-trailer-poster.jpg",
+  },
+  {
+    id: "author-crossing-divide",
+    title: "Crossing the Divide",
+    category: "Author Growth",
+    client: "Robert B. Marcus",
+    summary:
+      "A leadership book trailer that opens on the cost of disengaged teams, then presents the book as the system to fix it. Includes a bulk and corporate orders call to action.",
+    videoSrc: "/video/portfolio/crossing-the-divide-trailer.mp4",
+    videoPoster: "/video/portfolio/crossing-the-divide-trailer-poster.jpg",
+  },
+  {
+    id: "author-dating-dynamics",
+    title: "The 12 Laws of Dating Dynamics",
+    category: "Author Growth",
+    client: "Manuel Santana",
+    summary:
+      "A punchy relationship book trailer about the power games in modern dating, ending with retailer logos and a signed-copy offer.",
+    videoSrc: "/video/portfolio/dating-dynamics-trailer.mp4",
+    videoPoster: "/video/portfolio/dating-dynamics-trailer-poster.jpg",
+  },
+  {
+    id: "author-gold-mind",
+    title: "Discover Your Gold Mind",
+    category: "Author Growth",
+    client: "David L. Shabazz, Ph.D",
+    summary:
+      "A motivational trailer showing how a change in mindset changes everything that follows, from hard times to the boardroom.",
+    videoSrc: "/video/portfolio/discover-your-gold-mind-trailer.mp4",
+    videoPoster: "/video/portfolio/discover-your-gold-mind-trailer-poster.jpg",
+  },
+  {
+    id: "author-we-code-it",
+    title: "This Is How We Code It",
+    category: "Author Growth",
+    client: "Jeff Miller",
+    summary:
+      "A trailer for a practical book on building and testing stock trading strategies with code. Clean tech visuals show what readers will learn.",
+    videoSrc: "/video/portfolio/we-code-it-trailer.mp4",
+    videoPoster: "/video/portfolio/we-code-it-trailer-poster.jpg",
+  },
+  {
+    id: "author-abcs-rapture",
+    title: "The ABCs of the Rapture",
+    category: "Author Growth",
+    client: "Pastor Michael Drotos",
+    summary:
+      "A devotional book trailer that makes a big topic simple, featuring the author, warm golden visuals and scripture-led captions.",
+    videoSrc: "/video/portfolio/abcs-of-the-rapture-trailer.mp4",
+    videoPoster: "/video/portfolio/abcs-of-the-rapture-trailer-poster.jpg",
+  },
+  {
+    id: "author-oops-bit",
+    title: "Oops, I Bit My Friend",
+    category: "Author Growth",
+    client: "Children's picture book",
+    summary:
+      "A bright, animated trailer for a children's picture book about big feelings and learning from mistakes, using the book's own illustrations.",
+    videoSrc: "/video/portfolio/oops-i-bit-my-friend-trailer.mp4",
+    videoPoster: "/video/portfolio/oops-i-bit-my-friend-trailer-poster.jpg",
+  },
+  {
+    id: "ai-claim-concepts",
+    title: "Claim Concepts: Brand Ad",
+    category: "AI Video",
+    client: "Public insurance adjusters",
+    summary:
+      "An advert-style brand video for a public insurance adjusting company: a homeowner overwhelmed after a fire, then relief once experts take over the claim. Ends on the logo, phone number and website.",
+    videoSrc: "/video/portfolio/claim-concepts-ad.mp4",
+    videoPoster: "/video/portfolio/claim-concepts-ad-poster.jpg",
   },
   {
     id: "author-1",
