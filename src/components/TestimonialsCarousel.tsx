@@ -48,6 +48,26 @@ const TESTIMONIALS: Testimonial[] = [
     rating: 5,
   },
   {
+    quote:
+      "I had a wonderful experience working with Emmanuel on creating a cinematic video for my upcoming book. He was professional, patient, and very open to feedback throughout the process.",
+    name: "Alpha S.",
+    role: "Book Trailer Client",
+    rating: 5,
+  },
+  {
+    quote:
+      "I needed a video for my presentation, and this was exactly what I was looking for and was done very well. I am looking forward to working with this creator in the future.",
+    name: "Adrienne R.",
+    role: "Book Trailer Client",
+    rating: 5,
+  },
+  {
+    quote: "It was a pleasure working with Emmanuel. I highly recommend him!",
+    name: "Shadowsofwealth",
+    role: "Book Trailer Client",
+    rating: 5,
+  },
+  {
     quote: "I have enjoyed working with Emmanuel.",
     name: "Michael",
     role: "Book Promotion Client",
