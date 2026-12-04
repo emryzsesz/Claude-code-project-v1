@@ -109,7 +109,7 @@ export default function Home() {
           <HeroReveal>
             <div className="max-w-2xl">
               <HeroRevealItem>
-                <p className="text-sm font-semibold uppercase tracking-widest text-lime">
+                <p className="hero-text text-sm font-semibold uppercase tracking-widest text-lime-bright">
                   Websites. POS. AI Video. Growth.
                 </p>
               </HeroRevealItem>
@@ -117,13 +117,13 @@ export default function Home() {
                 <SplitText
                   as="h1"
                   text="Digital work that moves your business forward"
-                  className="text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl"
+                  className="hero-text text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl"
                   delay={0.3}
                   stagger={0.012}
                 />
               </HeroRevealItem>
               <HeroRevealItem className="mt-6">
-                <p className="max-w-xl text-lg leading-8 text-white/75">
+                <p className="hero-text max-w-xl text-lg leading-8 text-white/95">
                   Emryz Digital builds fast websites on Wix and Squarespace, sets
                   up dependable POS on Toast, Square and Clover, and makes AI
                   video ads and book trailers that get people watching.

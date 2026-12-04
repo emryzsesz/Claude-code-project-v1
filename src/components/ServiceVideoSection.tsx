@@ -91,6 +91,15 @@ export default function ServiceVideoSection({
         <span className="absolute left-[10%] bottom-[22%] h-10 w-10 rounded-[3px] bg-green/20" />
       </motion.div>
 
+      <div aria-hidden="true" className="absolute inset-0 bg-navy-dark/55" />
+      <div
+        aria-hidden="true"
+        className={`absolute inset-0 ${
+          align === "right"
+            ? "bg-gradient-to-l from-navy-dark/85 via-navy-dark/40 to-transparent"
+            : "bg-gradient-to-r from-navy-dark/85 via-navy-dark/40 to-transparent"
+        }`}
+      />
       <div
         aria-hidden="true"
         className="absolute inset-0 bg-gradient-to-t from-navy via-navy/30 to-navy/60"
@@ -105,16 +114,16 @@ export default function ServiceVideoSection({
           >
             <Icon className="h-6 w-6" />
           </span>
-          <p className="mt-5 text-sm font-semibold uppercase tracking-widest text-lime">
+          <p className="hero-text mt-5 text-sm font-semibold uppercase tracking-widest text-lime-bright">
             {eyebrow}
           </p>
           <SplitText
             as="h2"
             text={title}
             trigger="inView"
-            className="mt-4 text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl"
+            className="hero-text mt-4 text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl"
           />
-          <p className="mt-6 text-lg leading-8 text-white/75">{description}</p>
+          <p className="hero-text mt-6 text-lg leading-8 text-white/95">{description}</p>
           <div className={`mt-9 flex ${align === "right" ? "justify-end" : ""}`}>
             <Button href={href} variant="primary">
               {ctaLabel}

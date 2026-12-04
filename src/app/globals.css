@@ -12,6 +12,7 @@
   --green: #547e26;
   --green-dark: #3f5e1d;
   --lime: #769a38;
+  --lime-bright: #b6dc6e;
   --mist: #f5f7f4;
   --border-soft: #e2e6e2;
 }
@@ -20,6 +21,7 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-navy: var(--navy);
+  --color-lime-bright: var(--lime-bright);
   --color-navy-dark: var(--navy-dark);
   --color-navy-tint: var(--navy-tint);
   --color-green: var(--green);
@@ -171,4 +173,9 @@ h3 {
 
 .testimonial-group:hover .testimonial-track {
   animation-play-state: paused;
+}
+
+/* Readable text over background video */
+.hero-text {
+  text-shadow: 0 2px 12px rgba(4, 14, 26, 0.75), 0 1px 3px rgba(4, 14, 26, 0.6);
 }

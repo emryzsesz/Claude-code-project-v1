@@ -40,6 +40,11 @@ export default function HeroBackground() {
 
       <VideoBackdrop src={HERO_VIDEO_SRC} poster={HERO_POSTER_SRC} parallaxY={parallaxY} />
 
+      <div aria-hidden="true" className="absolute inset-0 bg-navy-dark/55" />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 bg-gradient-to-r from-navy-dark/85 via-navy-dark/40 to-transparent"
+      />
       <div
         aria-hidden="true"
         className="absolute inset-0 bg-gradient-to-t from-navy via-navy/10 to-navy/40"

@@ -62,6 +62,11 @@ export default function PageHero({
           <VideoBackdrop src={videoSrc} poster={posterSrc} parallaxY={parallaxY} />
         )}
 
+        <div aria-hidden="true" className="absolute inset-0 bg-navy-dark/55" />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-r from-navy-dark/85 via-navy-dark/40 to-transparent"
+        />
         <div
           aria-hidden="true"
           className="absolute inset-0 bg-gradient-to-t from-navy via-navy/20 to-navy/50"
@@ -80,7 +85,7 @@ export default function PageHero({
         <HeroReveal>
           <div className="max-w-2xl">
             <HeroRevealItem>
-              <p className="text-sm font-semibold uppercase tracking-widest text-lime">
+              <p className="hero-text text-sm font-semibold uppercase tracking-widest text-lime-bright">
                 {eyebrow}
               </p>
             </HeroRevealItem>
@@ -88,13 +93,13 @@ export default function PageHero({
               <SplitText
                 as="h1"
                 text={title}
-                className="text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl"
+                className="hero-text text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl"
                 delay={0.2}
                 stagger={0.012}
               />
             </HeroRevealItem>
             <HeroRevealItem className="mt-6">
-              <p className="max-w-xl text-lg leading-8 text-white/75">{description}</p>
+              <p className="hero-text max-w-xl text-lg leading-8 text-white/95">{description}</p>
             </HeroRevealItem>
             {ctaLabel && ctaHref && (
               <HeroRevealItem className="mt-9">
