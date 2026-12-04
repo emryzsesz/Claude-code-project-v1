@@ -84,7 +84,7 @@ export default function CustomCursor() {
     <div
       ref={dotRef}
       aria-hidden="true"
-      className="pointer-events-none fixed left-0 top-0 z-[90] flex items-center justify-center rounded-full bg-green transition-[width,height,background-color] duration-200 ease-out"
+      className="pointer-events-none fixed left-0 top-0 z-[200] flex items-center justify-center rounded-full bg-green transition-[width,height,background-color] duration-200 ease-out"
       style={{
         width: expanded ? 64 : 14,
         height: expanded ? 64 : 14,
