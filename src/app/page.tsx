@@ -49,8 +49,8 @@ const services = [
     description:
       "We make AI video ads, product promos and cinematic book trailers for TikTok, Reels, YouTube and Meta. No film crew, no studio budget, just video built to sell.",
     ctaLabel: "Explore AI Video Ads",
-    videoSrc: "/video/author-growth.mp4",
-    posterSrc: "/video/author-growth-poster.jpg",
+    videoSrc: "/video/ai-video.mp4",
+    posterSrc: "/video/ai-video-poster.jpg",
   },
   {
     href: "/services/author-growth",

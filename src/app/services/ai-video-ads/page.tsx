@@ -70,8 +70,8 @@ export default function AiVideoAdsPage() {
         eyebrow="AI Video Ads and Book Trailers"
         title="Video that makes people stop scrolling"
         description="AI video ads, product promos and cinematic book trailers for TikTok, Reels, YouTube and Meta. Studio quality without the studio budget."
-        videoSrc="/video/author-growth.mp4"
-        posterSrc="/video/author-growth-poster.jpg"
+        videoSrc="/video/ai-video.mp4"
+        posterSrc="/video/ai-video-poster.jpg"
         ctaLabel="Book a Free Video Idea Call"
         ctaHref={WHATSAPP_VIDEO_URL}
       />
