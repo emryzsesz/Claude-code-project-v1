@@ -28,6 +28,26 @@ const TESTIMONIALS: Testimonial[] = [
     rating: 5,
   },
   {
+    quote:
+      "Great person to work with! He is knowledgeable, professional, and pays great attention to detail. He responds quickly, is easy to communicate with, and consistently goes above and beyond. Highly recommend!",
+    name: "Pavel",
+    role: "Square POS Client, Cafe and Food Truck",
+    rating: 5,
+  },
+  {
+    quote:
+      "He went beyond the scope of work to help modifying items to make the menu easy to use. I am thankful for his dedication.",
+    name: "R. Trieu",
+    role: "Square POS Menu Build Client",
+    rating: 5,
+  },
+  {
+    quote: "Very professional and helpful. Highly recommended.",
+    name: "Simon",
+    role: "Toast POS Client",
+    rating: 5,
+  },
+  {
     quote: "I have enjoyed working with Emmanuel.",
     name: "Michael",
     role: "Book Promotion Client",
