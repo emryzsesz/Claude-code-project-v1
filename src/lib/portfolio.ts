@@ -121,6 +121,66 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     gallery: ["/images/portfolio/full/thrivewell.webp"],
   },
   {
+    id: "web-zenflow",
+    title: "Zenflow: Yoga & Wellness Studio",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "A clean, calming website concept for a yoga studio: class types, wellness programs, upcoming workshops, a blog, member testimonials and Book a Class buttons throughout.",
+    image: "/images/portfolio/zenflow.webp",
+    gallery: ["/images/portfolio/full/zenflow.webp"],
+  },
+  {
+    id: "web-phantasm",
+    title: "Phantasm: Halloween Costume Store",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "A dark, cinematic ecommerce concept for a costume brand: collections, new arrivals with prices and ratings, a three-question costume finder quiz, customer reviews and a newsletter signup.",
+    image: "/images/portfolio/phantasm.webp",
+    gallery: ["/images/portfolio/full/phantasm.webp"],
+  },
+  {
+    id: "web-lustre",
+    title: "Lustre: Car Detailing",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "A sleek, dark website concept for a car detailing business: service cards, a before and after slider, three pricing packages, reviews, a three-step process and a booking form with map.",
+    image: "/images/portfolio/lustre.webp",
+    gallery: ["/images/portfolio/full/lustre.webp"],
+  },
+  {
+    id: "web-lumina",
+    title: "Lumina Skincare",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "A natural, earthy skincare brand concept: brand philosophy, a four-step routine builder, a skin quiz, best sellers with Add to Cart, and a studio location section.",
+    image: "/images/portfolio/lumina.webp",
+    gallery: ["/images/portfolio/full/lumina.webp"],
+  },
+  {
+    id: "web-clean-cut",
+    title: "Clean Cut: Lawn Care",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "A bold lawn care website concept: trust stats, six services, why choose us, a three-step booking process, before and after results, reviews and Book Now calls to action.",
+    image: "/images/portfolio/clean-cut.webp",
+    gallery: ["/images/portfolio/full/clean-cut.webp"],
+  },
+  {
+    id: "web-skinora",
+    title: "Skinora: Skincare Clinic",
+    category: "Website",
+    client: "Concept design",
+    summary:
+      "A soft, feminine website concept for a skincare clinic: services, why choose us, a booking section, client results and a skincare blog.",
+    image: "/images/portfolio/skinora.webp",
+    gallery: ["/images/portfolio/full/skinora.webp"],
+  },
+  {
     id: "pos-master-fresh",
     title: "Master Fresh: Toast Menu Build",
     category: "POS",
