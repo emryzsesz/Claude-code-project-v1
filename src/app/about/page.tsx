@@ -100,6 +100,15 @@ export default function AboutPage() {
               Certified by Google (Ads Video), HubSpot (Digital Marketing)
               and Meta (Digital Marketing Associate).
             </p>
+            <figure className="mt-8 rounded-2xl border-l-4 border-green bg-navy-tint p-6">
+              <blockquote className="text-lg font-medium leading-8 text-navy">
+                &ldquo;He has a real gift for handling challenging situations
+                with both professionalism and genuine care.&rdquo;
+              </blockquote>
+              <figcaption className="mt-3 text-sm text-navy/60">
+                Evita, Business Plan and Brand Strategy Client &middot; 5.0 on Fiverr
+              </figcaption>
+            </figure>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <Button href={WHATSAPP_AUDIT_URL} variant="primary">
                 Book a Free Audit on WhatsApp
