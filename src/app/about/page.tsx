@@ -15,6 +15,20 @@ export const metadata: Metadata = {
   title: "About",
   description:
     "Emryz Digital is a small team focused on websites, POS solutions, and author growth. Learn about our approach and the platforms we work in.",
+  openGraph: {
+    title: "About Emmanuel Okodogbe | Emryz Digital",
+    description:
+      "Emryz Digital is a small team focused on websites, POS solutions, and author growth. Learn about our approach and the platforms we work in.",
+    url: "/about",
+    siteName: "Emryz Digital",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Emmanuel Okodogbe | Emryz Digital",
+    description:
+      "Emryz Digital is a small team focused on websites, POS solutions, and author growth. Learn about our approach and the platforms we work in.",
+  },
 };
 
 const platforms = [

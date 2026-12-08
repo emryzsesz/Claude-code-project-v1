@@ -15,6 +15,20 @@ export const metadata: Metadata = {
   title: "Author Growth and Book Promotion",
   description:
     "Emryz Digital helps authors build a readership with author websites, launch campaigns, email list building, and book promotion support.",
+  openGraph: {
+    title: "Book Trailers and Author Growth | Emryz Digital",
+    description:
+      "Emryz Digital helps authors build a readership with author websites, launch campaigns, email list building, and book promotion support.",
+    url: "/services/author-growth",
+    siteName: "Emryz Digital",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Book Trailers and Author Growth | Emryz Digital",
+    description:
+      "Emryz Digital helps authors build a readership with author websites, launch campaigns, email list building, and book promotion support.",
+  },
 };
 
 const included = [

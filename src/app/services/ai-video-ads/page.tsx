@@ -16,6 +16,20 @@ export const metadata: Metadata = {
   title: "AI Video Ads and Book Trailers",
   description:
     "Emryz Digital makes AI video ads, product promo videos and cinematic book trailers for TikTok, Instagram Reels, YouTube and Meta ads.",
+  openGraph: {
+    title: "AI Video Ads That Stop the Scroll | Emryz Digital",
+    description:
+      "Emryz Digital makes AI video ads, product promo videos and cinematic book trailers for TikTok, Instagram Reels, YouTube and Meta ads.",
+    url: "/services/ai-video-ads",
+    siteName: "Emryz Digital",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI Video Ads That Stop the Scroll | Emryz Digital",
+    description:
+      "Emryz Digital makes AI video ads, product promo videos and cinematic book trailers for TikTok, Instagram Reels, YouTube and Meta ads.",
+  },
 };
 
 const included = [

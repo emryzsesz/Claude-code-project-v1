@@ -16,6 +16,20 @@ export const metadata: Metadata = {
   title: "Web Design and Redesign on Wix and Squarespace",
   description:
     "Emryz Digital designs new websites and rebuilds existing ones on Wix and Squarespace, with clean layouts and pages built to convert.",
+  openGraph: {
+    title: "Website Design on Wix and Squarespace | Emryz Digital",
+    description:
+      "Emryz Digital designs new websites and rebuilds existing ones on Wix and Squarespace, with clean layouts and pages built to convert.",
+    url: "/services/web-design",
+    siteName: "Emryz Digital",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Website Design on Wix and Squarespace | Emryz Digital",
+    description:
+      "Emryz Digital designs new websites and rebuilds existing ones on Wix and Squarespace, with clean layouts and pages built to convert.",
+  },
 };
 
 const included = [

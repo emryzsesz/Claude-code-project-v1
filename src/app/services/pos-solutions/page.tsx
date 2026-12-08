@@ -16,6 +16,20 @@ export const metadata: Metadata = {
   title: "POS Solutions on Toast and Square",
   description:
     "Emryz Digital sets up and configures POS solutions on Toast and Square, including menus, staff training, online ordering, and reporting.",
+  openGraph: {
+    title: "Toast and Square POS Setup for Restaurants | Emryz Digital",
+    description:
+      "Emryz Digital sets up and configures POS solutions on Toast and Square, including menus, staff training, online ordering, and reporting.",
+    url: "/services/pos-solutions",
+    siteName: "Emryz Digital",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Toast and Square POS Setup for Restaurants | Emryz Digital",
+    description:
+      "Emryz Digital sets up and configures POS solutions on Toast and Square, including menus, staff training, online ordering, and reporting.",
+  },
 };
 
 const included = [

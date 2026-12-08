@@ -9,6 +9,20 @@ export const metadata: Metadata = {
   title: "Contact",
   description:
     "Tell Emryz Digital about your website, POS, AI video, or author growth project. We will get back to you within one business day.",
+  openGraph: {
+    title: "Contact Emryz Digital",
+    description:
+      "Tell Emryz Digital about your website, POS, AI video, or author growth project. We will get back to you within one business day.",
+    url: "/contact",
+    siteName: "Emryz Digital",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Emryz Digital",
+    description:
+      "Tell Emryz Digital about your website, POS, AI video, or author growth project. We will get back to you within one business day.",
+  },
 };
 
 export default function ContactPage() {
