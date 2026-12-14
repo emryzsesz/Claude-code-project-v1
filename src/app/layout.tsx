@@ -16,18 +16,9 @@ import LoadingScreen from "@/components/LoadingScreen";
 import CustomCursor from "@/components/motion/CustomCursor";
 import SoundToggle from "@/components/SoundToggle";
 import "./globals.css";
+import { SITE_URL } from "@/lib/site";
 
 
-
-// Resolves against whichever domain this deployment actually runs on:
-// the production domain once one is attached, the preview URL Vercel
-// assigns before that, or localhost in development. Never a hardcoded
-// domain that may not be live yet.
-const SITE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : process.env.VERCEL_URL
-    ? `https://${process.env.VERCEL_URL}`
-    : "http://localhost:3000";
 
 const SITE_TITLE = "Emryz Digital: Websites, POS Setup, AI Video Ads and Book Trailers";
 const SITE_DESCRIPTION =
