@@ -221,6 +221,26 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     videoPoster: "/video/portfolio/pizzeria-poster-stripe-fix-poster.jpg",
   },
   {
+    id: "pos-pizzeria-inventory",
+    title: "Pizzeria: Inventory and Recipe Cleanup",
+    category: "POS",
+    client: "Poster POS inventory",
+    summary:
+      "A pizzeria's stock showed negative balances across the kitchen, so reports and food cost could not be trusted. We rebuilt the slice recipes from the whole pizza, counted all four warehouses, cleared 143 phantom Tiramisu sales by fixing its production area, and left the team a bilingual English and Spanish guide so it stays clean.",
+    videoSrc: "/video/portfolio/pizzeria-poster-inventory-fix.mp4",
+    videoPoster: "/video/portfolio/pizzeria-poster-inventory-fix-poster.jpg",
+  },
+  {
+    id: "pos-cafe-square-fixes",
+    title: "Cafe and Food Truck: Square Fixes",
+    category: "POS",
+    client: "Cafe and food truck, Square POS",
+    summary:
+      "Three quick fixes for a cafe and food truck on Square: a menu item that now prints in the kitchen, an in-store cookie with four flavours against two online that now match, and a live online menu that shows just Chocolate Chip and Peanut Butter. Printer routing and the online menu both working as intended.",
+    videoSrc: "/video/portfolio/cafe-food-truck-square-fixes.mp4",
+    videoPoster: "/video/portfolio/cafe-food-truck-square-fixes-poster.jpg",
+  },
+  {
     id: "pos-lakes-easy-hire",
     title: "Lakes Easy Hire: Booking System Setup",
     category: "POS",
