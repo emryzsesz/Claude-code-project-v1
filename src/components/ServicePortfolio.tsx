@@ -344,8 +344,8 @@ export default function ServicePortfolio({
         )}
       </Reveal>
       <RevealGroup className="mt-10 grid gap-8 md:grid-cols-2">
-        {(showAll ? projects : projects.slice(0, initialCount)).map((project) => (
-          <RevealItem key={project.id}>
+        {(showAll ? projects : projects.slice(0, initialCount)).map((project, i) => (
+          <RevealItem key={project.id} standalone={i >= initialCount}>
             <ProjectCard
               project={project}
               highlighted={hash === projectSlug(project)}

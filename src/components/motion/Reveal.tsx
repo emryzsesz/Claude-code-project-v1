@@ -89,11 +89,34 @@ export function RevealItem({
   children,
   className = "",
   role,
+  standalone = false,
 }: {
   children: ReactNode;
   className?: string;
   role?: string;
+  /**
+   * Use for items mounted after the parent RevealGroup has already played
+   * (for example cards added by a "Show all" button). A one shot group
+   * does not replay its variants for children that arrive later, which
+   * left those items stuck at opacity 0, so they reveal on their own
+   * when they scroll into view instead.
+   */
+  standalone?: boolean;
 }) {
+  if (standalone) {
+    return (
+      <motion.div
+        className={className}
+        role={role}
+        initial={{ opacity: 0, y: 28 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: "0px 0px -40px 0px" }}
+        transition={{ duration: 0.6, ease: EASE }}
+      >
+        {children}
+      </motion.div>
+    );
+  }
   return (
     <motion.div className={className} role={role} variants={itemVariants}>
       {children}
