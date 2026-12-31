@@ -8,10 +8,9 @@ type Stat =
   | { kind: "text"; text: string };
 
 const STATS: Stat[] = [
-  { kind: "count", value: 100, suffix: " Plus", label: "Projects Completed" },
+  { kind: "count", value: 40, suffix: "+", label: "Projects Completed" },
   { kind: "count", value: 4, suffix: "", label: "Service Areas" },
-  { kind: "count", value: 3, suffix: "", label: "Google, HubSpot and Meta Certifications" },
-  { kind: "text", text: "Toast, Square and Clover Specialist" },
+  { kind: "text", text: "Toast and Square Specialist" },
 ];
 
 /**
@@ -28,7 +27,7 @@ export default function StatsSection() {
         className="absolute inset-0 bg-gradient-to-t from-[#0a1420] via-transparent to-[#0a1420]"
       />
       <Container className="relative z-10">
-        <RevealGroup className="grid grid-cols-2 gap-10 lg:grid-cols-4">
+        <RevealGroup className="grid grid-cols-1 gap-10 sm:grid-cols-3">
           {STATS.map((stat, i) => (
             <RevealItem key={i} className="text-center">
               {stat.kind === "count" ? (

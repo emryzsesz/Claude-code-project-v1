@@ -27,7 +27,8 @@ export type PortfolioProject = {
 };
 
 /**
- * Every entry below is a real Emryz Digital client project.
+ * Entries marked client: "Concept design" or "Concept video" are practice
+ * or spec pieces, not client work. Everything else is a client project.
  */
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   {
@@ -495,6 +496,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     id: "ai-emryz-kitchen",
     title: "Emryz Kitchen: Restaurant Promo",
     category: "AI Video",
+    client: "Concept video",
     summary:
       "A fast, appetite-driven restaurant promo: sizzling close-ups, burgers built layer by layer, city diners and flame-finished dishes, with bold kinetic captions and a logo reveal.",
     videoSrc: "/video/portfolio/emryz-kitchen-ad.mp4",
@@ -522,6 +524,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     id: "ai-glovo",
     title: "Glovo: Food Delivery Ad",
     category: "AI Video",
+    client: "Concept video",
     summary:
       "A vertical lifestyle ad for a delivery app: a busy woman's day from gym to office to car, ending in bed with her food order. Word-by-word captions keep the pace tight.",
     videoSrc: "/video/portfolio/glovo-ad.mp4",
@@ -531,6 +534,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     id: "ai-chowdeck",
     title: "Chowdeck: App Promo",
     category: "AI Video",
+    client: "Concept video",
     summary:
       "A bright animated app promo walking through the order flow: search, cart, checkout and live rider tracking, ending on the brand and an Order Now call to action.",
     videoSrc: "/video/portfolio/chowdeck-ad.mp4",

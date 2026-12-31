@@ -92,7 +92,7 @@ export default function AiVideoAdsPage() {
 
       <ServicePortfolio
         heading="AI video ads and trailers we have made"
-        intro="Real projects for real clients. Press play to watch right here."
+        intro="Client work and concept pieces, each one labeled. Press play to watch right here."
         projects={videos}
       />
 

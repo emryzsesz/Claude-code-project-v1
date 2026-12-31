@@ -110,10 +110,6 @@ export default function AboutPage() {
               beyond, on your business hours. When you hire Emryz Digital,
               you talk to me, the person doing the work.
             </p>
-            <p className="mt-4 text-base leading-7 text-navy/70">
-              Certified by Google (Ads Video), HubSpot (Digital Marketing)
-              and Meta (Digital Marketing Associate).
-            </p>
             <figure className="mt-8 rounded-2xl border-l-4 border-green bg-navy-tint p-6">
               <blockquote className="text-lg font-medium leading-8 text-navy">
                 &ldquo;He has a real gift for handling challenging situations

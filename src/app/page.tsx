@@ -68,7 +68,7 @@ const services = [
 const transitionStyles: SectionTransitionStyle[] = ["wipe", "radial", "curtain"];
 
 const reasons = [
-  "Platform specialists, not generalists. We focus on Wix, Squarespace, Toast, Square and Clover, so we know every setting and every workaround.",
+  "Platform specialists, not generalists. We focus on Wix, Squarespace, Toast and Square, so we know every setting and every workaround.",
   "Real communication. You work directly with the person doing the work, not a support queue.",
   "Built to last. We set things up so your team can manage them once we hand off the keys.",
   "Clear pricing. You know the full cost before we start a single task.",
