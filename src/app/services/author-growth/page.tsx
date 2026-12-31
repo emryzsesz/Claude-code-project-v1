@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import ServicePortfolio from "@/components/ServicePortfolio";
+import PricingSection from "@/components/PricingSection";
+import { AUTHOR_PRICING } from "@/lib/pricing";
 import { PORTFOLIO_PROJECTS } from "@/lib/portfolio";
 import Section from "@/components/Section";
 import FeatureCards from "@/components/FeatureCards";
@@ -78,7 +80,7 @@ export default function AuthorGrowthPage() {
       <PageHero
         eyebrow="Author Growth"
         title="Author growth and book promotion"
-        description="Writing the book is only half the job. We help authors build a readership, plan a launch, and keep selling long after release day."
+        description="Writing the book is only half the job. We help authors build a readership, plan a launch, and keep selling long after release day. Book trailers start from $80."
         videoSrc="/video/author-growth.mp4"
         posterSrc="/video/author-growth-poster.jpg"
         ctaLabel="Start a Project"
@@ -92,6 +94,8 @@ export default function AuthorGrowthPage() {
           (p) => p.category === "Author Growth" && (p.youtubeId || p.videoSrc)
         )}
       />
+
+      <PricingSection pricing={AUTHOR_PRICING} ctaHref={"/contact"} />
 
       <SectionReveal style={transitionStyles[0]}>
         <Section className="bg-mist">

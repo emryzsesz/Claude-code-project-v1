@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import ServicePortfolio from "@/components/ServicePortfolio";
+import PricingSection from "@/components/PricingSection";
+import { POS_PRICING } from "@/lib/pricing";
 import { PORTFOLIO_PROJECTS } from "@/lib/portfolio";
 import Section from "@/components/Section";
 import FeatureCards from "@/components/FeatureCards";
@@ -72,7 +74,7 @@ export default function PosSolutionsPage() {
       <PageHero
         eyebrow="POS Solutions"
         title="POS solutions on Toast and Square"
-        description="Restaurants, cafes, retail shops, and service businesses trust Toast and Square to run their front counter. We set the system up right the first time, so you spend less time fighting technology and more time serving customers."
+        description="Restaurants, cafes, retail shops, and service businesses trust Toast and Square to run their front counter. We set the system up right the first time, so you spend less time fighting technology and more time serving customers. Setups start from $300."
         videoSrc="/video/pos-solutions.mp4"
         posterSrc="/video/pos-solutions-poster.jpg"
         ctaLabel="Start a Project"
@@ -84,6 +86,8 @@ export default function PosSolutionsPage() {
         intro="Real Toast and Square projects for restaurants and retail businesses."
         projects={PORTFOLIO_PROJECTS.filter((p) => p.category === "POS")}
       />
+
+      <PricingSection pricing={POS_PRICING} ctaHref={"/contact"} />
 
       <SectionReveal style={transitionStyles[0]}>
         <Section className="bg-mist">

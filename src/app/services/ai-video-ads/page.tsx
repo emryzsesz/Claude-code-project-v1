@@ -10,6 +10,8 @@ import SectionReveal, {
 } from "@/components/motion/SectionReveal";
 import { PORTFOLIO_PROJECTS } from "@/lib/portfolio";
 import ServicePortfolio from "@/components/ServicePortfolio";
+import PricingSection from "@/components/PricingSection";
+import { VIDEO_PRICING } from "@/lib/pricing";
 import { WHATSAPP_VIDEO_URL } from "@/lib/contact";
 
 export const metadata: Metadata = {
@@ -83,7 +85,7 @@ export default function AiVideoAdsPage() {
       <PageHero
         eyebrow="AI Video Ads and Book Trailers"
         title="Video that makes people stop scrolling"
-        description="AI video ads, product promos and cinematic book trailers for TikTok, Reels, YouTube and Meta. Studio quality without the studio budget."
+        description="AI video ads, product promos and cinematic book trailers for TikTok, Reels, YouTube and Meta. Studio quality without the studio budget. Ads start from $60."
         videoSrc="/video/ai-video.mp4"
         posterSrc="/video/ai-video-poster.jpg"
         ctaLabel="Book a Free Video Idea Call"
@@ -95,6 +97,8 @@ export default function AiVideoAdsPage() {
         intro="Client work and concept pieces, each one labeled. Press play to watch right here."
         projects={videos}
       />
+
+      <PricingSection pricing={VIDEO_PRICING} ctaHref={WHATSAPP_VIDEO_URL} />
 
       <SectionReveal style={transitionStyles[1]}>
         <Section className="bg-mist">

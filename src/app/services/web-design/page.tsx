@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import ServicePortfolio from "@/components/ServicePortfolio";
+import PricingSection from "@/components/PricingSection";
+import { WEB_PRICING } from "@/lib/pricing";
 import { PORTFOLIO_PROJECTS } from "@/lib/portfolio";
 import Section from "@/components/Section";
 import FeatureCards from "@/components/FeatureCards";
@@ -72,7 +74,7 @@ export default function WebDesignPage() {
       <PageHero
         eyebrow="Web Solutions"
         title="Web design and redesign on Wix and Squarespace"
-        description="A new website or a full refresh of the one you already have. Built on the platform that fits your business, with a design that looks as good on a phone as it does on a desktop monitor."
+        description="A new website or a full refresh of the one you already have. Built on the platform that fits your business, with a design that looks as good on a phone as it does on a desktop monitor. Packages start from $500."
         videoSrc="/video/web-design.mp4"
         posterSrc="/video/web-design-poster.jpg"
         ctaLabel="Start a Project"
@@ -86,6 +88,8 @@ export default function WebDesignPage() {
           (p) => p.category === "Wix" || p.category === "Squarespace" || p.category === "Website"
         )}
       />
+
+      <PricingSection pricing={WEB_PRICING} ctaHref={"/contact"} />
 
       <SectionReveal style={transitionStyles[0]}>
         <Section className="bg-mist">
