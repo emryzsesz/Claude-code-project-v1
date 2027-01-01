@@ -9,11 +9,11 @@ import { BOOKING_URL } from "@/lib/contact";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Tell Emryz Digital about your website, POS, AI video, or author growth project. We will get back to you within one business day.",
+    "Tell Emryz Digital about your website, POS, AI video, or author growth project. I will get back to you within one business day.",
   openGraph: {
     title: "Contact Emryz Digital",
     description:
-      "Tell Emryz Digital about your website, POS, AI video, or author growth project. We will get back to you within one business day.",
+      "Tell Emryz Digital about your website, POS, AI video, or author growth project. I will get back to you within one business day.",
     url: "/contact",
     siteName: "Emryz Digital",
     type: "website",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Contact Emryz Digital",
     description:
-      "Tell Emryz Digital about your website, POS, AI video, or author growth project. We will get back to you within one business day.",
+      "Tell Emryz Digital about your website, POS, AI video, or author growth project. I will get back to you within one business day.",
   },
 };
 
@@ -32,7 +32,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Get in touch"
         title="Contact Us"
-        description="Tell us a little about your business or your book, and what you need. We will get back to you within one business day."
+        description="Tell me a little about your business or your book, and what you need. I will get back to you within one business day."
       />
 
       <section className="relative isolate overflow-hidden bg-[#0a1420] py-20 sm:py-28">

@@ -47,22 +47,22 @@ const steps = [
   {
     title: "Discovery Call",
     description:
-      "We learn how your business runs day to day, from order flow to staffing to reporting needs.",
+      "I learn how your business runs day to day, from order flow to staffing to reporting needs.",
   },
   {
     title: "Plan and Proposal",
     description:
-      "You receive a setup plan and a fixed price before we touch your account.",
+      "You receive a setup plan and a fixed price before I touch your account.",
   },
   {
     title: "Build and Configure",
     description:
-      "We build your menu or catalog, set up staff accounts, and connect the tools you already use.",
+      "I build your menu or catalog, set up staff accounts, and connect the tools you already use.",
   },
   {
     title: "Training and Support",
     description:
-      "We train your team on the system and stay available as your business changes.",
+      "I train your team on the system and stay available as your business changes.",
   },
 ];
 
@@ -74,7 +74,7 @@ export default function PosSolutionsPage() {
       <PageHero
         eyebrow="POS Solutions"
         title="POS solutions on Toast and Square"
-        description="Restaurants, cafes, retail shops, and service businesses trust Toast and Square to run their front counter. We set the system up right the first time, so you spend less time fighting technology and more time serving customers. Setups start from $300."
+        description="Restaurants, cafes, retail shops, and service businesses trust Toast and Square to run their front counter. I set the system up right the first time, so you spend less time fighting technology and more time serving customers. Setups start from $300."
         videoSrc="/video/pos-solutions.mp4"
         posterSrc="/video/pos-solutions-poster.jpg"
         ctaLabel="Start a Project"
@@ -82,7 +82,7 @@ export default function PosSolutionsPage() {
       />
 
       <ServicePortfolio
-        heading="POS setups we have delivered"
+        heading="POS setups I have delivered"
         intro="Real Toast and Square projects for restaurants and retail businesses."
         projects={PORTFOLIO_PROJECTS.filter((p) => p.category === "POS")}
       />
@@ -139,8 +139,7 @@ export default function PosSolutionsPage() {
               Platforms
             </h2>
             <p className="mt-4 max-w-2xl text-base leading-7 text-navy/70">
-              Both are strong systems, and we set up each one regularly.
-              Here is how we help you choose.
+              Both are strong systems, and I set up each one regularly. Here is how I help you choose.
             </p>
           </Reveal>
           <div className="mt-10">
@@ -157,7 +156,7 @@ export default function PosSolutionsPage() {
                     "Works well across restaurants, retail, and service businesses that want a simpler, flexible system.",
                 },
               ]}
-              note="We will walk through how your business actually operates and recommend the platform that fits, not the one that is easiest to sell."
+              note="I will walk through how your business actually operates and recommend the platform that fits, not the one that is easiest to sell."
             />
           </div>
         </Section>
@@ -176,7 +175,7 @@ export default function PosSolutionsPage() {
 
       <CTASection
         heading="Ready to fix your front counter for good?"
-        body="Tell us about your business and how you operate, and we will show you exactly what a properly configured system looks like."
+        body="Tell me about your business and how you operate, and I will show you exactly what a properly configured system looks like."
       />
     </>
   );

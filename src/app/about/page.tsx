@@ -14,11 +14,11 @@ import { WHATSAPP_AUDIT_URL } from "@/lib/contact";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Emryz Digital is a small team focused on websites, POS solutions, and author growth. Learn about our approach and the platforms we work in.",
+    "Emryz Digital is run by Emmanuel Okodogbe and focused on websites, POS solutions, and author growth. Learn about my approach and the platforms I work in.",
   openGraph: {
     title: "About Emmanuel Okodogbe | Emryz Digital",
     description:
-      "Emryz Digital is a small team focused on websites, POS solutions, and author growth. Learn about our approach and the platforms we work in.",
+      "Emryz Digital is run by Emmanuel Okodogbe and focused on websites, POS solutions, and author growth. Learn about my approach and the platforms I work in.",
     url: "/about",
     siteName: "Emryz Digital",
     type: "website",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "About Emmanuel Okodogbe | Emryz Digital",
     description:
-      "Emryz Digital is a small team focused on websites, POS solutions, and author growth. Learn about our approach and the platforms we work in.",
+      "Emryz Digital is run by Emmanuel Okodogbe and focused on websites, POS solutions, and author growth. Learn about my approach and the platforms I work in.",
   },
 };
 
@@ -48,22 +48,22 @@ const values = [
   {
     title: "Depth over breadth",
     description:
-      "We chose four focus areas on purpose. That focus lets us go deep on Wix, Squarespace, Toast, Square and AI video instead of spreading thin across dozens of tools.",
+      "I chose four focus areas on purpose. That focus lets me go deep on Wix, Squarespace, Toast, Square and AI video instead of spreading thin across dozens of tools.",
   },
   {
     title: "Plain language",
     description:
-      "We explain what we are doing and why, in terms that make sense even if you have never touched a website builder or a POS dashboard before.",
+      "I explain what I am doing and why, in terms that make sense even if you have never touched a website builder or a POS dashboard before.",
   },
   {
     title: "Ownership at handoff",
     description:
-      "Everything we build is set up so you own it fully. You get the logins, the training, and the ability to run things without us if you ever choose to.",
+      "Everything I build is set up so you own it fully. You get the logins, the training, and the ability to run things without me if you ever choose to.",
   },
   {
     title: "Steady follow through",
     description:
-      "A launch date is a milestone, not a finish line. We stay available after go live, because that is when most of the real questions show up.",
+      "A launch date is a milestone, not a finish line. I stay available after go live, because that is when most of the real questions show up.",
   },
 ];
 
@@ -136,16 +136,13 @@ export default function AboutPage() {
           <PixelAccent corner="top-right" />
           <Reveal className="mx-auto max-w-2xl text-center">
             <p className="text-sm font-semibold uppercase tracking-widest text-green">
-              Who we are
+              Who I am
             </p>
             <h2 className="mt-4 text-3xl font-semibold text-navy sm:text-4xl">
               What drives the work
             </h2>
             <p className="mt-4 text-base leading-7 text-navy/70">
-              We focus on four areas where we can make the biggest
-              difference: websites, point of sale systems, AI video, and
-              book promotion. That focus means we know our tools well and we do
-              not waste your time or your budget learning on the job.
+              I focus on four areas where I can make the biggest difference: websites, point of sale systems, AI video, and book promotion. That focus means I know my tools well and I do not waste your time or your budget learning on the job.
             </p>
           </Reveal>
           <RevealGroup className="mt-14 grid gap-10 sm:grid-cols-2">
@@ -169,12 +166,10 @@ export default function AboutPage() {
         <Section>
           <Reveal>
             <h2 className="text-3xl font-semibold text-navy sm:text-4xl">
-              Platforms we work in every week
+              Platforms I work in every week
             </h2>
             <p className="mt-4 max-w-2xl text-base leading-7 text-navy/70">
-              We keep this list short so we can stay genuinely good at each
-              one, rather than spreading our attention across every platform
-              on the market.
+              I keep this list short so I can stay genuinely good at each one, rather than spreading my attention across every platform on the market.
             </p>
           </Reveal>
           <RevealGroup className="mt-10 flex flex-wrap gap-3" role="list">
@@ -192,8 +187,8 @@ export default function AboutPage() {
       </SectionReveal>
 
       <CTASection
-        heading="Want to work with us?"
-        body="Reach out and tell us what you are working on. We will let you know honestly whether we are the right fit."
+        heading="Want to work with me?"
+        body="Reach out and tell me what you are working on. I will let you know honestly whether I am the right fit."
       />
     </>
   );

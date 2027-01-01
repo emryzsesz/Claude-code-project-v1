@@ -21,7 +21,7 @@ export type ServicePricing = {
 
 const PAYMENT_FAQ: Faq = {
   q: "How does payment work?",
-  a: "We agree the price in writing before any work starts. Larger projects can be split into milestones, for example half upfront and the rest on delivery.",
+  a: "I agree the price in writing before any work starts. Larger projects can be split into milestones, for example half upfront and the rest on delivery.",
 };
 
 const TIMEZONE_FAQ: Faq = {
@@ -32,7 +32,7 @@ const TIMEZONE_FAQ: Faq = {
 export const WEB_PRICING: ServicePricing = {
   heading: "Website packages",
   intro:
-    "Fixed prices for Wix and Squarespace websites. You see the full price before we start.",
+    "Fixed prices for Wix and Squarespace websites. You see the full price before I start.",
   tiers: [
     {
       name: "Starter",

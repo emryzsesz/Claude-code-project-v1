@@ -53,17 +53,17 @@ const steps = [
   {
     title: "Brief",
     description:
-      "You tell us the product, the audience and where the video will run. We suggest the angle and the hook.",
+      "You tell me the product, the audience and where the video will run. I suggest the angle and the hook.",
   },
   {
     title: "Storyboard",
     description:
-      "You see the scenes, script and style before we make anything, so there are no surprises.",
+      "You see the scenes, script and style before I make anything, so there are no surprises.",
   },
   {
     title: "Produce",
     description:
-      "We create the video with AI visuals, editing, captions, voiceover and music, sized for each platform.",
+      "I create the video with AI visuals, editing, captions, voiceover and music, sized for each platform.",
   },
   {
     title: "Deliver and Revise",
@@ -93,7 +93,7 @@ export default function AiVideoAdsPage() {
       />
 
       <ServicePortfolio
-        heading="AI video ads and trailers we have made"
+        heading="AI video ads and trailers I have made"
         intro="Client work and concept pieces, each one labeled. Press play to watch right here."
         projects={videos}
       />
@@ -143,7 +143,7 @@ export default function AiVideoAdsPage() {
 
       <CTASection
         heading="Want a video idea for your business or book?"
-        body="Message us on WhatsApp with what you sell or what your book is about. We will send back a free video concept and hook."
+        body="Message me on WhatsApp with what you sell or what your book is about. I will send back a free video concept and hook."
         buttonLabel="Get a Free Video Idea"
         buttonHref={WHATSAPP_VIDEO_URL}
       />

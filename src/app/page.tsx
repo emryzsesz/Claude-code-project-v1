@@ -25,7 +25,7 @@ const services = [
     eyebrow: "Web Design and Redesign",
     title: "Websites built on Wix and Squarespace",
     description:
-      "We design new websites and rebuild tired ones on Wix and Squarespace. Clean layouts, clear messaging, and pages built to turn visitors into customers.",
+      "I design new websites and rebuild tired ones on Wix and Squarespace. Clean layouts, clear messaging, and pages built to turn visitors into customers.",
     ctaLabel: "Explore Web Design",
     videoSrc: "/video/web-design.mp4",
     posterSrc: "/video/web-design-poster.jpg",
@@ -36,7 +36,7 @@ const services = [
     eyebrow: "POS Solutions",
     title: "Front counters that run on Toast and Square",
     description:
-      "We set up and configure Toast and Square so your front counter runs smoothly. Menus, catalogs, staff training, and reporting, all handled for you.",
+      "I set up and configure Toast and Square so your front counter runs smoothly. Menus, catalogs, staff training, and reporting, all handled for you.",
     ctaLabel: "Explore POS Solutions",
     videoSrc: "/video/pos-solutions.mp4",
     posterSrc: "/video/pos-solutions-poster.jpg",
@@ -47,7 +47,7 @@ const services = [
     eyebrow: "AI Video Ads and Book Trailers",
     title: "Video that makes people stop scrolling",
     description:
-      "We make AI video ads, product promos and cinematic book trailers for TikTok, Reels, YouTube and Meta. No film crew, no studio budget, just video built to sell.",
+      "I make AI video ads, product promos and cinematic book trailers for TikTok, Reels, YouTube and Meta. No film crew, no studio budget, just video built to sell.",
     ctaLabel: "Explore AI Video Ads",
     videoSrc: "/video/ai-video.mp4",
     posterSrc: "/video/ai-video-poster.jpg",
@@ -58,7 +58,7 @@ const services = [
     eyebrow: "Author Growth",
     title: "Readers found for authors who write books",
     description:
-      "We help authors build an audience and sell more books. Author websites, launch campaigns, and a promotion plan built around your writing career.",
+      "I help authors build an audience and sell more books. Author websites, launch campaigns, and a promotion plan built around your writing career.",
     ctaLabel: "Explore Author Growth",
     videoSrc: "/video/author-growth.mp4",
     posterSrc: "/video/author-growth-poster.jpg",
@@ -68,17 +68,17 @@ const services = [
 const transitionStyles: SectionTransitionStyle[] = ["wipe", "radial", "curtain"];
 
 const reasons = [
-  "Platform specialists, not generalists. We focus on Wix, Squarespace, Toast and Square, so we know every setting and every workaround.",
+  "Platform specialists, not generalists. I focus on Wix, Squarespace, Toast and Square, so I know every setting and every workaround.",
   "Real communication. You work directly with the person doing the work, not a support queue.",
-  "Built to last. We set things up so your team can manage them once we hand off the keys.",
-  "Clear pricing. You know the full cost before we start a single task.",
+  "Built to last. I set things up so your team can manage them once I hand off the keys.",
+  "Clear pricing. You know the full cost before I start a single task.",
 ];
 
 const steps = [
   {
     title: "Discovery Call",
     description:
-      "We learn about your business, your goals, and what is not working today.",
+      "I learn about your business, your goals, and what is not working today.",
   },
   {
     title: "Plan and Proposal",
@@ -88,12 +88,12 @@ const steps = [
   {
     title: "Build",
     description:
-      "We design, build, and test everything, with regular updates along the way.",
+      "I design, build, and test everything, with regular updates along the way.",
   },
   {
     title: "Launch and Support",
     description:
-      "We launch your project and stay available for training and ongoing support.",
+      "I launch your project and stay available for training and ongoing support.",
   },
 ];
 
@@ -116,7 +116,7 @@ export default function Home() {
               <HeroRevealItem className="mt-4">
                 <SplitText
                   as="h1"
-                  text="Digital work that moves your business forward"
+                  text="Websites, POS and video for small businesses and authors"
                   className="hero-text text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl"
                   delay={0.3}
                   stagger={0.012}
@@ -124,9 +124,7 @@ export default function Home() {
               </HeroRevealItem>
               <HeroRevealItem className="mt-6">
                 <p className="hero-text max-w-xl text-lg leading-8 text-white/95">
-                  Emryz Digital builds fast websites on Wix and Squarespace, sets
-                  up dependable POS on Toast, Square and Clover, and makes AI
-                  video ads and book trailers that get people watching.
+                  I am Emmanuel, founder of Emryz Digital. I build fast websites on Wix and Squarespace, set up dependable POS on Toast, Square and Clover, and make AI video ads and book trailers that get people watching.
                 </p>
               </HeroRevealItem>
               <HeroRevealItem className="mt-9">
@@ -135,7 +133,7 @@ export default function Home() {
                     Book a Free Audit
                   </Button>
                   <Button href="#services" variant="ghost-light">
-                    See Our Services
+                    See Services
                   </Button>
                 </div>
               </HeroRevealItem>
@@ -174,9 +172,7 @@ export default function Home() {
               Why businesses choose Emryz Digital
             </h2>
             <p className="mt-4 text-base leading-7 text-navy/70">
-              We keep our focus narrow on purpose. That focus means we know
-              our tools well and we do not spend your budget learning on the
-              job.
+              I keep my focus narrow on purpose. That means I know my tools well and I do not spend your budget learning on the job.
             </p>
           </Reveal>
           <RevealGroup className="space-y-6" role="list">
@@ -198,7 +194,7 @@ export default function Home() {
         <PixelAccent corner="bottom-left" />
         <Reveal className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-semibold tracking-tight text-navy sm:text-4xl">
-            How we work
+            How I work
           </h2>
           <p className="mt-4 text-base leading-7 text-navy/70">
             A simple process, from the first call to the day your project
@@ -216,7 +212,7 @@ export default function Home() {
             What clients say
           </h2>
           <p className="mt-4 text-base leading-7 text-white/70">
-            A few words from clients we have worked with across web design,
+            A few words from clients I have worked with across web design,
             POS setup, and book promotion.
           </p>
         </Reveal>
@@ -227,7 +223,7 @@ export default function Home() {
 
       <CTASection
         heading="Not sure where your business is leaking money?"
-        body="Get a free 2027 Revenue Leak Audit. We take a 10 minute look at your website, POS and online ordering, and tell you exactly what to fix."
+        body="Get a free 2027 Revenue Leak Audit. I take a 10 minute look at your website, POS and online ordering, and tell you exactly what to fix."
         buttonLabel="Book a Free Audit on WhatsApp"
         buttonHref={WHATSAPP_AUDIT_URL}
       />

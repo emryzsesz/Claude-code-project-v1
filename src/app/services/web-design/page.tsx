@@ -40,14 +40,14 @@ const included = [
   "Copywriting support so your pages say the right thing",
   "A mobile layout for every page, not just the homepage",
   "Contact forms, booking tools, and online store setup where needed",
-  "Training so your team can make simple updates without calling us",
+  "Training so your team can make simple updates without calling me",
 ];
 
 const steps = [
   {
     title: "Discovery Call",
     description:
-      "We review your current site, if you have one, and talk through your goals and audience.",
+      "I review your current site, if you have one, and talk through your goals and audience.",
   },
   {
     title: "Plan and Proposal",
@@ -57,12 +57,12 @@ const steps = [
   {
     title: "Design and Build",
     description:
-      "We design every page, build it on your platform, and test it across phones, tablets, and desktops.",
+      "I design every page, build it on your platform, and test it across phones, tablets, and desktops.",
   },
   {
     title: "Launch and Training",
     description:
-      "We publish the site and walk your team through how to make simple edits on your own.",
+      "I publish the site and walk your team through how to make simple edits on your own.",
   },
 ];
 
@@ -82,7 +82,7 @@ export default function WebDesignPage() {
       />
 
       <ServicePortfolio
-        heading="Websites we have built"
+        heading="Websites I have built"
         intro="Client websites and concept designs on Wix, Squarespace and WordPress. Click any project to see the full website."
         projects={PORTFOLIO_PROJECTS.filter(
           (p) => p.category === "Wix" || p.category === "Squarespace" || p.category === "Website"
@@ -141,8 +141,7 @@ export default function WebDesignPage() {
               Platforms
             </h2>
             <p className="mt-4 max-w-2xl text-base leading-7 text-navy/70">
-              Both platforms build fast, reliable websites, and we work in
-              each one every week. Here is how we help you choose.
+              Both platforms build fast, reliable websites, and I work in each one every week. Here is how I help you choose.
             </p>
           </Reveal>
           <div className="mt-10">
@@ -159,7 +158,7 @@ export default function WebDesignPage() {
                     "A strong fit for businesses that want a clean, editorial look with a simpler setup and fewer moving parts to manage.",
                 },
               ]}
-              note="During your discovery call we will tell you which platform fits your goals and budget. We recommend the one that is right for you, not the one that is easier for us."
+              note="During your discovery call I will tell you which platform fits your goals and budget. I recommend the one that is right for you, not the one that is easier for me."
             />
           </div>
         </Section>
@@ -178,7 +177,7 @@ export default function WebDesignPage() {
 
       <CTASection
         heading="Ready for a website that works as hard as you do?"
-        body="Tell us about your business and current site, and we will show you exactly what a new or refreshed site could look like."
+        body="Tell me about your business and current site, and I will show you exactly what a new or refreshed site could look like."
       />
     </>
   );

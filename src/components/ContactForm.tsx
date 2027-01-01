@@ -128,7 +128,7 @@ export default function ContactForm() {
       {sent && (
         <p className="text-sm text-lime">
           Your email application should now be open with your message ready
-          to send. If nothing opened, write to us directly at {CONTACT_EMAIL}.
+          to send. If nothing opened, write to me directly at {CONTACT_EMAIL}.
         </p>
       )}
     </form>

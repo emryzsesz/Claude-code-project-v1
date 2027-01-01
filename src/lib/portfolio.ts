@@ -36,7 +36,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     title: "Proceeds Solution LLC",
     category: "Wix",
     summary:
-      "A company that helps homeowners, heirs, and estate representatives recover unclaimed surplus funds after a foreclosure or tax sale. We built a full Wix site that explains the recovery process in plain language, walks visitors through eligibility, and backs every claim with trust signals and an FAQ. The result is a clear path from a visitor asking if they are owed money to a submitted eligibility check.",
+      "A company that helps homeowners, heirs, and estate representatives recover unclaimed surplus funds after a foreclosure or tax sale. I built a full Wix site that explains the recovery process in plain language, walks visitors through eligibility, and backs every claim with trust signals and an FAQ. The result is a clear path from a visitor asking if they are owed money to a submitted eligibility check.",
     image: "/images/portfolio/wix-2.jpg",
     gallery: ["/images/portfolio/full/proceeds-solution.webp"],
     url: "https://www.proceedssolution.com/",
@@ -46,7 +46,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     title: "Legacy Response",
     category: "Wix",
     summary:
-      "A nonprofit software company behind three connected products, aKinder Volunteer, aKinder Wellness, and aKinder Chat, each aimed at strengthening community health and volunteer engagement. We built a Wix Studio site that introduces all three products clearly, backs the mission with a founder quote, and gives nonprofits an easy path to request a demo. The result is a site that turns a broad mission into three understandable offers nonprofits can act on.",
+      "A nonprofit software company behind three connected products, aKinder Volunteer, aKinder Wellness, and aKinder Chat, each aimed at strengthening community health and volunteer engagement. I built a Wix Studio site that introduces all three products clearly, backs the mission with a founder quote, and gives nonprofits an easy path to request a demo. The result is a site that turns a broad mission into three understandable offers nonprofits can act on.",
     image: "/images/portfolio/wix-1.jpg",
     gallery: ["/images/portfolio/full/legacy-response.webp"],
     url: "https://xiomaramio.wixstudio.com/legacyresponse",
@@ -56,7 +56,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     title: "The Tour Pals",
     category: "Squarespace",
     summary:
-      "A VIP theme park tour company guiding families through Disney, Universal, and Epic Universe parks across Florida and California. We built a vibrant Squarespace site with a free trip planning call, real guest testimonials, and a results strip showing over 500 VIP tours delivered a year, a 98 percent satisfaction rate, and over 200 reviews. The result is a site that turns a big, once in a lifetime trip decision into an easy booked call.",
+      "A VIP theme park tour company guiding families through Disney, Universal, and Epic Universe parks across Florida and California. I built a vibrant Squarespace site with a free trip planning call, real guest testimonials, and a results strip showing over 500 VIP tours delivered a year, a 98 percent satisfaction rate, and over 200 reviews. The result is a site that turns a big, once in a lifetime trip decision into an easy booked call.",
     image: "/images/portfolio/squarespace-2.jpg",
     gallery: ["/images/portfolio/full/the-tour-pals.webp"],
     url: "https://www.thetourpals.com/",
@@ -187,7 +187,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: "POS",
     client: "Master Fresh, Toast POS",
     summary:
-      "This restaurant's Toast account had every dish set up as its own separate menu, which made the staff screen and reports hard to use. We cleared it out and rebuilt it properly: one master menu, clear Food and Drinks groups, 7 dishes and 8 drinks with the right pricing, 84 changes checked and published. Watch the full build from day one to live menu.",
+      "This restaurant's Toast account had every dish set up as its own separate menu, which made the staff screen and reports hard to use. I cleared it out and rebuilt it properly: one master menu, clear Food and Drinks groups, 7 dishes and 8 drinks with the right pricing, 84 changes checked and published. Watch the full build from day one to live menu.",
     videoSrc: "/video/portfolio/master-fresh-toast-build.mp4",
     videoPoster: "/video/portfolio/master-fresh-toast-build-poster.jpg",
   },
@@ -197,7 +197,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: "POS",
     client: "Vietnamese restaurant, Square POS",
     summary:
-      "The owner's Square account had 32 auto-generated placeholder items that didn't match her real menu, all with no set price. We cleared them and rebuilt from scratch: 53 items across 6 categories, 16 and 24 oz drink sizes, 17 modifier sets with smart rules, dining options, customer name capture and item codes that match the menu on her counter TV. She came back for a second phase: 39 Side Dish and Catering items.",
+      "The owner's Square account had 32 auto-generated placeholder items that didn't match her real menu, all with no set price. I cleared them and rebuilt from scratch: 53 items across 6 categories, 16 and 24 oz drink sizes, 17 modifier sets with smart rules, dining options, customer name capture and item codes that match the menu on her counter TV. She came back for a second phase: 39 Side Dish and Catering items.",
     videoSrc: "/video/portfolio/baguette-bistro-square-build.mp4",
     videoPoster: "/video/portfolio/baguette-bistro-square-build-poster.jpg",
   },
@@ -207,7 +207,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: "POS",
     client: "Cafe and food truck, Square POS",
     summary:
-      "The cafe and food truck were split across two Square locations, with devices scattered and leftover variations cluttering items. We merged everything into one cafe location, routed drinks to the barista and food to the kitchen, set up syrup and flavour modifiers, ticket numbers on every order, a spend $100 get $5 off loyalty reward, and a curated online menu customers can order from for pickup.",
+      "The cafe and food truck were split across two Square locations, with devices scattered and leftover variations cluttering items. I merged everything into one cafe location, routed drinks to the barista and food to the kitchen, set up syrup and flavour modifiers, ticket numbers on every order, a spend $100 get $5 off loyalty reward, and a curated online menu customers can order from for pickup.",
     videoSrc: "/video/portfolio/world-of-desserts-square-overhaul.mp4",
     videoPoster: "/video/portfolio/world-of-desserts-square-overhaul-poster.jpg",
   },
@@ -217,7 +217,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: "POS",
     client: "Poster POS, Poster Site and Stripe",
     summary:
-      "An artisanal pizzeria's online card payments kept failing at checkout. We traced it in the Stripe logs to an old key still saved in Poster Site, cleared it, connected the current keys and tested end to end. Card, Apple Pay and Google Pay now work, the first live online payment went through, and the order landed in Poster POS paid by card.",
+      "An artisanal pizzeria's online card payments kept failing at checkout. I traced it in the Stripe logs to an old key still saved in Poster Site, cleared it, connected the current keys and tested end to end. Card, Apple Pay and Google Pay now work, the first live online payment went through, and the order landed in Poster POS paid by card.",
     videoSrc: "/video/portfolio/pizzeria-poster-stripe-fix.mp4",
     videoPoster: "/video/portfolio/pizzeria-poster-stripe-fix-poster.jpg",
   },
@@ -227,7 +227,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: "POS",
     client: "Poster POS inventory",
     summary:
-      "A pizzeria's stock showed negative balances across the kitchen, so reports and food cost could not be trusted. We rebuilt the slice recipes from the whole pizza, counted all four warehouses, cleared 143 phantom Tiramisu sales by fixing its production area, and left the team a bilingual English and Spanish guide so it stays clean.",
+      "A pizzeria's stock showed negative balances across the kitchen, so reports and food cost could not be trusted. I rebuilt the slice recipes from the whole pizza, counted all four warehouses, cleared 143 phantom Tiramisu sales by fixing its production area, and left the team a bilingual English and Spanish guide so it stays clean.",
     videoSrc: "/video/portfolio/pizzeria-poster-inventory-fix.mp4",
     videoPoster: "/video/portfolio/pizzeria-poster-inventory-fix-poster.jpg",
   },
@@ -247,7 +247,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: "POS",
     client: "Campervan hire, Booqable",
     summary:
-      "A UK campervan hire business was taking bookings through a basic website. We set up Booqable as a proper booking system: the campervan as a bookable, tracked inventory item, every booking logged with pickup and return dates and times, day-based pricing, and invoices ready to send from each order.",
+      "A UK campervan hire business was taking bookings through a basic website. I set up Booqable as a proper booking system: the campervan as a bookable, tracked inventory item, every booking logged with pickup and return dates and times, day-based pricing, and invoices ready to send from each order.",
     videoSrc: "/video/portfolio/lakes-easy-hire-booqable-setup.mp4",
     videoPoster: "/video/portfolio/lakes-easy-hire-booqable-setup-poster.jpg",
   },
@@ -256,7 +256,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     title: "The Wholesale Hair Guy",
     category: "POS",
     summary:
-      "An online retailer selling hair extensions, closures, and accessories at wholesale pricing, with a catalog spanning bonnets, clip ins, glue, and HD closures in a full range of textures. We set up their Square account and built out the complete item library, organized into clear reporting categories with real pricing and live stock status for every product. The result is a catalog that is actually running, synced to their online store, ready to sell and easy for their team to keep current. Watch the walkthrough.",
+      "An online retailer selling hair extensions, closures, and accessories at wholesale pricing, with a catalog spanning bonnets, clip ins, glue, and HD closures in a full range of textures. I set up their Square account and built out the complete item library, organized into clear reporting categories with real pricing and live stock status for every product. The result is a catalog that is actually running, synced to their online store, ready to sell and easy for their team to keep current. Watch the walkthrough.",
     client: "Square POS and Square Online",
     image: "/images/portfolio/pos-1.jpg",
     hoverLabel: "Square POS Setup",

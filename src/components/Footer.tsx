@@ -25,9 +25,7 @@ export default function Footer() {
           </p>
           <p className="mx-auto mt-4 max-w-md text-sm leading-6 text-white/60">
             Emryz Digital helps small businesses and independent authors grow
-            online. We build websites on Wix and Squarespace, set up POS
-            solutions on Toast and Square, and run promotion campaigns for
-            authors who want more readers.
+            online. I build websites on Wix and Squarespace, set up POS solutions on Toast and Square, and run promotion campaigns for authors who want more readers.
           </p>
         </Reveal>
       </Container>

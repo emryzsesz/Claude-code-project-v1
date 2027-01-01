@@ -53,7 +53,7 @@ const steps = [
   {
     title: "Discovery Call",
     description:
-      "We learn about your book, your genre, your current audience, and your goals for this release.",
+      "I learn about your book, your genre, your current audience, and your goals for this release.",
   },
   {
     title: "Plan and Proposal",
@@ -63,12 +63,12 @@ const steps = [
   {
     title: "Build and Launch",
     description:
-      "We build your author website, prepare your campaign materials, and coordinate your launch window.",
+      "I build your author website, prepare your campaign materials, and coordinate your launch window.",
   },
   {
     title: "Grow and Support",
     description:
-      "We keep working after launch day, since most books sell steadily over time, not only in the first week.",
+      "I keep working after launch day, since most books sell steadily over time, not only in the first week.",
   },
 ];
 
@@ -80,7 +80,7 @@ export default function AuthorGrowthPage() {
       <PageHero
         eyebrow="Author Growth"
         title="Author growth and book promotion"
-        description="Writing the book is only half the job. We help authors build a readership, plan a launch, and keep selling long after release day. Book trailers start from $80."
+        description="Writing the book is only half the job. I help authors build a readership, plan a launch, and keep selling long after release day. Book trailers start from $80."
         videoSrc="/video/author-growth.mp4"
         posterSrc="/video/author-growth-poster.jpg"
         ctaLabel="Start a Project"
@@ -88,7 +88,7 @@ export default function AuthorGrowthPage() {
       />
 
       <ServicePortfolio
-        heading="Book trailers we have made"
+        heading="Book trailers I have made"
         intro="Cinematic trailers for real authors. Press play to watch right here."
         projects={PORTFOLIO_PROJECTS.filter(
           (p) => p.category === "Author Growth" && (p.youtubeId || p.videoSrc)
@@ -133,7 +133,7 @@ export default function AuthorGrowthPage() {
             <RevealItem>
               <p>
                 Independently published and traditionally published authors
-                alike. Our approach adjusts to how you publish.
+                alike. My approach adjusts to how you publish.
               </p>
             </RevealItem>
           </RevealGroup>
@@ -147,8 +147,7 @@ export default function AuthorGrowthPage() {
               Platforms
             </h2>
             <p className="mt-4 max-w-2xl text-base leading-7 text-navy/70">
-              We meet readers where they already are, and we build systems
-              you can keep using long after our work together ends.
+              I meet readers where they already are, and I build systems you can keep using long after our work together ends.
             </p>
           </Reveal>
           <RevealGroup className="mt-10 grid gap-5 sm:grid-cols-2" role="list">
@@ -178,7 +177,7 @@ export default function AuthorGrowthPage() {
 
       <CTASection
         heading="Ready to reach more readers?"
-        body="Tell us about your book and your timeline, and we will show you exactly how we can help you launch and grow."
+        body="Tell me about your book and your timeline, and I will show you exactly how I can help you launch and grow."
       />
     </>
   );
