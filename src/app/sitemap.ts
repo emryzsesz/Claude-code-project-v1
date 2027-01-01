@@ -9,6 +9,8 @@ const ROUTES: { path: string; priority: number }[] = [
   { path: "/services/author-growth", priority: 0.8 },
   { path: "/about", priority: 0.6 },
   { path: "/contact", priority: 0.7 },
+  { path: "/privacy", priority: 0.3 },
+  { path: "/terms", priority: 0.3 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

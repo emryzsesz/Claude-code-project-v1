@@ -4,6 +4,7 @@ import ContactForm from "@/components/ContactForm";
 import ParticleField from "@/components/motion/ParticleField";
 import Container from "@/components/Container";
 import Reveal from "@/components/motion/Reveal";
+import { BOOKING_URL } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -74,6 +75,18 @@ export default function ContactPage() {
                     data-cursor-label="open"
                   >
                     Chat with Emmanuel on WhatsApp
+                  </a>
+                </div>
+                <div>
+                  <p className="font-semibold text-white">Book a call</p>
+                  <a
+                    href={BOOKING_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-lime hover:text-green"
+                    data-cursor-label="book"
+                  >
+                    Free 30-minute call on Calendly
                   </a>
                 </div>
                 <div>

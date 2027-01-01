@@ -2,6 +2,14 @@ import Link from "next/link";
 import Container from "./Container";
 import FooterLogo from "./FooterLogo";
 import Reveal from "./motion/Reveal";
+import { InstagramIcon, LinkedInIcon, XIcon } from "./icons";
+import { BOOKING_URL, INSTAGRAM_URL, LINKEDIN_URL, X_URL } from "@/lib/contact";
+
+const SOCIALS = [
+  { label: "LinkedIn", href: LINKEDIN_URL, Icon: LinkedInIcon },
+  { label: "Instagram", href: INSTAGRAM_URL, Icon: InstagramIcon },
+  { label: "X", href: X_URL, Icon: XIcon },
+];
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -84,6 +92,16 @@ export default function Footer() {
                 Contact
               </Link>
             </li>
+            <li>
+              <Link href="/privacy" className="hover:text-lime" data-cursor-label="view">
+                Privacy Policy
+              </Link>
+            </li>
+            <li>
+              <Link href="/terms" className="hover:text-lime" data-cursor-label="view">
+                Terms of Service
+              </Link>
+            </li>
           </ul>
         </div>
 
@@ -110,6 +128,33 @@ export default function Footer() {
                 +234 816 599 3286
               </a>
             </li>
+            <li>
+              <a
+                href={BOOKING_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-lime"
+                data-cursor-label="book"
+              >
+                Book a free 30-minute call
+              </a>
+            </li>
+          </ul>
+          <ul className="mt-6 flex items-center gap-4 text-white/60">
+            {SOCIALS.map(({ label, href, Icon }) => (
+              <li key={label}>
+                <a
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Emryz Digital on ${label}`}
+                  className="hover:text-lime"
+                  data-cursor-label="open"
+                >
+                  <Icon className="h-5 w-5" />
+                </a>
+              </li>
+            ))}
           </ul>
         </div>
       </Container>

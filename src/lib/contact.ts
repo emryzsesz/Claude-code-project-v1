@@ -17,3 +17,9 @@ const VIDEO_MESSAGE =
 export const WHATSAPP_VIDEO_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   VIDEO_MESSAGE
 )}`;
+
+export const BOOKING_URL = "https://calendly.com/emryzdigital/30min";
+
+export const LINKEDIN_URL = "https://www.linkedin.com/in/emryz/";
+export const INSTAGRAM_URL = "https://www.instagram.com/emryzdigital/";
+export const X_URL = "https://x.com/EmryzCode";
