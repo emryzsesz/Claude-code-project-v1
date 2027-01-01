@@ -116,7 +116,7 @@ export default function Home() {
               <HeroRevealItem className="mt-4">
                 <SplitText
                   as="h1"
-                  text="Websites, POS and video for small businesses and authors"
+                  text="Digital work that moves your business forward"
                   className="hero-text text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl"
                   delay={0.3}
                   stagger={0.012}
@@ -124,7 +124,7 @@ export default function Home() {
               </HeroRevealItem>
               <HeroRevealItem className="mt-6">
                 <p className="hero-text max-w-xl text-lg leading-8 text-white/95">
-                  I am Emmanuel, founder of Emryz Digital. I build fast websites on Wix and Squarespace, set up dependable POS on Toast, Square and Clover, and make AI video ads and book trailers that get people watching.
+                  Emryz Digital builds fast websites on Wix and Squarespace, sets up dependable POS on Toast, Square and Clover, and makes AI video ads and book trailers that get people watching.
                 </p>
               </HeroRevealItem>
               <HeroRevealItem className="mt-9">
