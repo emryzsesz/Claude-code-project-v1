@@ -1,4 +1,4 @@
-export const CONTACT_EMAIL = "emryzdigital@gmail.com";
+export const CONTACT_EMAIL = "hello@emryzdigital.com";
 export const WHATSAPP_NUMBER = "2348165993286";
 export const WHATSAPP_DISPLAY = "+234 816 599 3286";
 

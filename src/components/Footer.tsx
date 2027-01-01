@@ -112,11 +112,11 @@ export default function Footer() {
           <ul className="mt-4 space-y-3 text-sm text-white/60">
             <li>
               <a
-                href="mailto:emryzdigital@gmail.com"
+                href="mailto:hello@emryzdigital.com"
                 className="hover:text-lime"
                 data-cursor-label="open"
               >
-                emryzdigital@gmail.com
+                hello@emryzdigital.com
               </a>
             </li>
             <li>

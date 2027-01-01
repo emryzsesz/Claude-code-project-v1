@@ -58,11 +58,11 @@ export default function ContactPage() {
                 <div>
                   <p className="font-semibold text-white">Email</p>
                   <a
-                    href="mailto:emryzdigital@gmail.com"
+                    href="mailto:hello@emryzdigital.com"
                     className="text-lime hover:text-green"
                     data-cursor-label="open"
                   >
-                    emryzdigital@gmail.com
+                    hello@emryzdigital.com
                   </a>
                 </div>
                 <div>
